@@ -691,9 +691,9 @@ export default function Navbar({ onNavigate }) {
                     </div>
                     <div>
                       <div className="text-xs font-bold text-slate-800 group-hover:text-[#00AEEF] transition-colors">
-                        Certificates & Governance
+                        Official Certificates & Registrations
                       </div>
-                      <div className="text-[10.5px] text-slate-500">Schedule M, COA protocols & compliance</div>
+                      <div className="text-[10.5px] text-slate-500">Government Trademark & GSTIN documents</div>
                     </div>
                   </Link>
 
@@ -716,20 +716,20 @@ export default function Navbar({ onNavigate }) {
                   </a>
 
                   <a
-                    href="/documents/CATLOP.pdf"
+                    href="/documents/aerolife-pharma-gst-reg.pdf"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="flex items-start gap-2.5 p-2 rounded-xl hover:bg-sky-50/60 transition-colors group"
+                    className="flex items-start gap-2.5 p-2 rounded-xl hover:bg-emerald-50/60 transition-colors group"
                   >
-                    <div className="w-8 h-8 rounded-lg bg-[#ED1C24]/10 text-[#ED1C24] flex items-center justify-center flex-shrink-0 mt-0.5">
+                    <div className="w-8 h-8 rounded-lg bg-emerald-50 text-emerald-600 flex items-center justify-center flex-shrink-0 mt-0.5">
                       <FileText className="w-4 h-4" />
                     </div>
                     <div className="flex-1">
-                      <div className="text-xs font-bold text-slate-800 group-hover:text-[#ED1C24] transition-colors flex items-center justify-between">
-                        <span>Official Product Catalog</span>
-                        <span className="text-[9px] font-extrabold bg-red-100 text-[#ED1C24] px-1.5 py-0.5 rounded">PDF</span>
+                      <div className="text-xs font-bold text-slate-800 group-hover:text-emerald-700 transition-colors flex items-center justify-between">
+                        <span>GST Registration (Form REG-06)</span>
+                        <span className="text-[9px] font-extrabold bg-emerald-100 text-emerald-800 px-1.5 py-0.5 rounded">PDF</span>
                       </div>
-                      <div className="text-[10.5px] text-slate-500">Complete 84 Formulation Monograph (57 MB)</div>
+                      <div className="text-[10.5px] text-slate-500">GSTIN: 27BFRPR0345L1ZV • Maharashtra</div>
                     </div>
                   </a>
                 </div>
@@ -938,7 +938,7 @@ export default function Navbar({ onNavigate }) {
                       : 'text-slate-700 hover:bg-slate-50'
                       }`}
                   >
-                    <span>Certificates & Governance</span>
+                    <span>Official Certificates</span>
                     {currentTab === 'certificates' && <span className="w-2 h-2 rounded-full bg-[#00AEEF]" />}
                   </Link>
                   <div className="bg-slate-50 p-2 border-t border-slate-100 space-y-1">
@@ -955,16 +955,16 @@ export default function Navbar({ onNavigate }) {
                       <span className="text-[9px] font-bold bg-emerald-100 text-emerald-800 px-1.5 py-0.2 rounded">PDF</span>
                     </a>
                     <a
-                      href="/documents/CATLOP.pdf"
+                      href="/documents/aerolife-pharma-gst-reg.pdf"
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="flex items-center justify-between px-2.5 py-1.5 rounded-lg text-xs font-semibold text-slate-700 hover:text-[#ED1C24] hover:bg-red-50 transition-colors"
+                      className="flex items-center justify-between px-2.5 py-1.5 rounded-lg text-xs font-semibold text-slate-700 hover:text-emerald-700 hover:bg-emerald-50 transition-colors"
                     >
                       <span className="flex items-center gap-1.5">
-                        <FileText className="w-3.5 h-3.5 text-[#ED1C24]" />
-                        <span>Official Product Catalog</span>
+                        <FileText className="w-3.5 h-3.5 text-emerald-600" />
+                        <span>GST Certificate (Form REG-06)</span>
                       </span>
-                      <span className="text-[9px] font-bold bg-red-100 text-[#ED1C24] px-1.5 py-0.2 rounded">PDF</span>
+                      <span className="text-[9px] font-bold bg-emerald-100 text-emerald-800 px-1.5 py-0.2 rounded">PDF</span>
                     </a>
                   </div>
                 </div>

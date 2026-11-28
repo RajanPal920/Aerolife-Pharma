@@ -514,9 +514,25 @@ export const CATEGORIES = [
         "isFlagship": false,
         "description": "AERO AtoZ TABLETS features Antioxidant, Multivitamin, Multimineral and Vitamin B12 Tablets. Available in standard commercial packaging as listed in the official catalog.",
         "therapeuticCategory": "Therapeutic Micronutrient Formulation"
+      },
+      {
+        "id": "aerolite-hair-tablet",
+        "slug": "aerolite-hair-tablet",
+        "name": "Aerolite Hair Tablet",
+        "category": "tablets",
+        "composition": "Biotin, Calcium D-Pantothenate, Histidine, Cysteine, Copper, Iron, Selenium, Niacinamide with Amino Acid Tablet",
+        "dosageForm": "Tablet",
+        "strength": "Biotin, Calcium D-Pantothenate, Minerals & Amino Acids",
+        "pack": "1 x 10 Tablets",
+        "page": 10,
+        "image": "/assets/products/aerolite-hair-tablet.jpg",
+        "imagePending": false,
+        "isFlagship": false,
+        "description": "Aerolite Hair Tablet is an advanced pharmaceutical formulation featuring Biotin, Calcium D-Pantothenate, Histidine, Cysteine, Copper, Iron, Selenium, and Niacinamide with Amino Acids for hair follicle nourishment, keratin structural support, and scalp health.",
+        "therapeuticCategory": "Hair Follicle Nourishment & Keratin Support Formulation"
       }
     ],
-    "count": 31
+    "count": 32
   },
   {
     "id": "capsules",
@@ -1350,9 +1366,25 @@ export const CATEGORIES = [
         "isFlagship": true,
         "description": "AEROVIT ORS Powder features Dextrose with Vitamin C, Zinc & Electrolyte Powder. Available in standard commercial packaging as listed in the official catalog.",
         "therapeuticCategory": "Instant Electrolyte Hydration & Fatigue Relief Powder"
+      },
+      {
+        "id": "aerovit-z",
+        "slug": "aerovit-z",
+        "name": "Aerovit-Z",
+        "category": "powders",
+        "composition": "Dextrose with Vitamin C & Mineral Powder",
+        "dosageForm": "Powder",
+        "strength": "Dextrose IP + Vitamin C IP + Mineral Powder IP",
+        "pack": "105 gm",
+        "page": 24,
+        "image": "/assets/products/aerovit-z.jpg",
+        "imagePending": false,
+        "isFlagship": false,
+        "description": "Aerovit-Z is an instant energy drink powder formulation featuring Dextrose with Vitamin C & Mineral Powder in refreshing orange flavour. Formulated to deliver immediate revitalizing energy, electrolyte replenishment, and daily vitamin C immunity support.",
+        "therapeuticCategory": "Instant Energy Drink & Immunity Booster Powder"
       }
     ],
-    "count": 8
+    "count": 9
   },
   {
     "id": "drops",

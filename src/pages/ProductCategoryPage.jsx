@@ -2,6 +2,7 @@ import React, { useState, useMemo, useRef, useEffect } from 'react';
 import { useParams, Link, useNavigate } from 'react-router-dom';
 import {
   CATEGORIES,
+  ALL_PRODUCTS,
   getCategoryBySlug,
   getProductsByCategory,
   searchProducts
@@ -52,6 +53,16 @@ export default function ProductCategoryPage() {
   const currentCategory = useMemo(() => {
     return getCategoryBySlug(categorySlug) || CATEGORIES[0];
   }, [categorySlug]);
+
+  // Resilient fallback: If URL parameter matches a product slug rather than a category, redirect seamlessly
+  useEffect(() => {
+    if (categorySlug && !getCategoryBySlug(categorySlug)) {
+      const directProd = ALL_PRODUCTS.find(p => p.slug === categorySlug || p.id === categorySlug);
+      if (directProd) {
+        navigate(`/products/${directProd.categorySlug}/${directProd.slug}`, { replace: true });
+      }
+    }
+  }, [categorySlug, navigate]);
 
   const [inCategorySearch, setInCategorySearch] = useState('');
   const [selectedDosageFilter, setSelectedDosageFilter] = useState('all');
@@ -401,7 +412,7 @@ export default function ProductCategoryPage() {
           </Link>
 
           <div className="text-xs text-slate-500">
-            All 84 products verified against <strong className="text-slate-700 font-semibold">Official Company Catalog</strong> • Aerolife Pharma
+            All {ALL_PRODUCTS.length} products verified against <strong className="text-slate-700 font-semibold">Official Company Catalog</strong> • Aerolife Pharma
           </div>
         </div>
 
@@ -418,7 +429,7 @@ export default function ProductCategoryPage() {
         description={`Connect with our commercial desk to request batch pricing, MOQ requirements, and product dossiers for ${currentCategory.title}.`}
         primaryText="REQUEST CATEGORY QUOTE"
         primaryLink="/quote"
-        secondaryText="EXPLORE ALL 84 PRODUCTS"
+        secondaryText={`EXPLORE ALL ${ALL_PRODUCTS.length} PRODUCTS`}
         secondaryLink="/products"
         whatsappMessage={`Hi Aerolife Pharma, I would like to inquire about commercial supply and dossiers for ${currentCategory.title}.`}
       />

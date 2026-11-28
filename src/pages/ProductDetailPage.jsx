@@ -28,14 +28,17 @@ export default function ProductDetailPage() {
   const { categorySlug, productSlug } = useParams();
   const navigate = useNavigate();
 
-  // Find category and product
-  const category = useMemo(() => {
-    return getCategoryBySlug(categorySlug) || CATEGORIES[0];
-  }, [categorySlug]);
-
   const product = useMemo(() => {
-    return getProductBySlug(category.slug, productSlug);
-  }, [category, productSlug]);
+    return getProductBySlug(categorySlug, productSlug);
+  }, [categorySlug, productSlug]);
+
+  // Find category - either from categorySlug or from product's actual category
+  const category = useMemo(() => {
+    if (product && product.category) {
+      return getCategoryBySlug(product.category) || getCategoryBySlug(categorySlug) || CATEGORIES[0];
+    }
+    return getCategoryBySlug(categorySlug) || CATEGORIES[0];
+  }, [product, categorySlug]);
 
   // Related products from same category
   const relatedProducts = useMemo(() => {

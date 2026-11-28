@@ -131,7 +131,7 @@ export default function ProductsPage() {
   const faqs = [
     {
       q: 'What pharmaceutical formulations does Aerolife Pharma offer?',
-      a: 'Aerolife Pharma offers 84 verified commercial products across distinct dosage forms: Tablets & Caplets (31 products), Hard & Softgel Capsules (10 products), Oral Liquids & Syrups (20 products), Pediatric Dry Syrups with sterile water (3 products), Eye Drops & Ear Drops (2 products), Creams, Gels & Ointments (6 products), Nutraceuticals & Dry Powders (8 products), Bandages & Medical Supplies (1 product), and Derma/Specialized Healthcare (3 products). All products are verified against our official commercial monograph catalog (CATLOP.pdf).'
+      a: `Aerolife Pharma offers ${ALL_PRODUCTS.length} verified commercial products across distinct dosage forms: Tablets & Caplets (32 products), Hard & Softgel Capsules (10 products), Oral Liquids & Syrups (20 products), Pediatric Dry Syrups with sterile water (3 products), Eye Drops & Ear Drops (2 products), Creams, Gels & Ointments (6 products), Nutraceuticals & Dry Powders (9 products), Bandages & Medical Supplies (1 product), and Derma/Specialized Healthcare (3 products). All products are verified against our official commercial catalog.`
     },
     {
       q: 'How does Aerolife Pharma ensure high visibility and quality standards for all packaging?',
@@ -139,7 +139,7 @@ export default function ProductsPage() {
     },
     {
       q: 'Are all products available for nationwide supply and PCD franchise?',
-      a: 'Yes. All 84 formulations are produced under stringent WHO-GMP guidelines and are readily available for PCD pharma franchise distribution, commercial hospital supply, and institutional procurement with exclusive district-wise monopoly rights.'
+      a: `Yes. All ${ALL_PRODUCTS.length} formulations are produced under stringent WHO-GMP guidelines and are readily available for PCD pharma franchise distribution, commercial hospital supply, and institutional procurement with exclusive district-wise monopoly rights.`
     },
     {
       q: 'How can distributors, hospitals, or PCD franchise partners place an order?',
@@ -201,7 +201,7 @@ export default function ProductsPage() {
                 type="text"
                 value={searchQuery}
                 onChange={handleSearchChange}
-                placeholder="Search 84 products by brand name, active composition, or pack..."
+                placeholder={`Search ${ALL_PRODUCTS.length} products by brand name, active composition, or pack...`}
                 className="w-full pl-12 pr-10 py-3.5 bg-white text-slate-900 rounded-xl text-sm sm:text-base font-medium shadow-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-[#00AEEF] focus:border-[#00AEEF] transition-all placeholder-slate-400"
               />
               {searchQuery && (
@@ -225,7 +225,7 @@ export default function ProductsPage() {
                   onClick={clearSearch}
                   className="text-[#00AEEF] hover:underline cursor-pointer"
                 >
-                  Show all 84 products
+                  Show all {ALL_PRODUCTS.length} products
                 </button>
               </div>
             )}
@@ -362,7 +362,7 @@ export default function ProductsPage() {
               className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl text-xs font-bold text-[#ED1C24] bg-white border border-[#ED1C24]/30 hover:bg-red-50 transition-colors self-start sm:self-auto cursor-pointer"
             >
               <X className="w-3.5 h-3.5" />
-              <span>Clear Filter (Show All 84 Products)</span>
+              <span>Clear Filter (Show All {ALL_PRODUCTS.length} Products)</span>
             </button>
           </div>
         )}
@@ -520,7 +520,7 @@ export default function ProductsPage() {
               onClick={clearSearch}
               className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-[#00AEEF] hover:bg-[#0097D1] text-white text-xs font-bold shadow-md transition-all cursor-pointer"
             >
-              <span>View All 84 Products</span>
+              <span>View All {ALL_PRODUCTS.length} Products</span>
             </button>
           </div>
         )}
