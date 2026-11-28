@@ -91,8 +91,7 @@ export default function ProductCategoryPage() {
       prods = prods.filter(p =>
         p.name.toLowerCase().includes(q) ||
         p.composition.toLowerCase().includes(q) ||
-        p.pack.toLowerCase().includes(q) ||
-        String(p.page).includes(q)
+        p.pack.toLowerCase().includes(q)
       );
     }
 
@@ -333,12 +332,6 @@ export default function ProductCategoryPage() {
                   <span className="absolute top-2.5 right-2.5 text-[10px] font-extrabold text-slate-800 bg-[#F1F5F9]/95 border border-slate-200 px-2.5 py-0.5 rounded-full uppercase tracking-wider backdrop-blur-xs shadow-xs z-20">
                     {product.dosageForm}
                   </span>
-
-                  {product.page && (
-                    <span className="absolute bottom-2.5 left-3 text-[10px] font-bold text-slate-500 bg-white/95 border border-slate-200/90 px-2 py-0.5 rounded shadow-xs z-20">
-                      Page {product.page}
-                    </span>
-                  )}
                 </div>
 
                 {/* Product Information Body */}

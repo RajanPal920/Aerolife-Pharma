@@ -451,13 +451,6 @@ export default function ProductsPage() {
                         <span className="absolute top-3 right-3 text-[10px] font-extrabold text-slate-800 bg-[#F1F5F9]/95 border border-slate-200/90 px-2.5 py-0.5 rounded-full uppercase tracking-wider backdrop-blur-xs shadow-xs z-20">
                           {prod.dosageForm || 'Product'}
                         </span>
-
-                        {/* Catalog Page Reference Tag */}
-                        {prod.page && (
-                          <span className="absolute bottom-2.5 left-3 text-[10px] font-bold text-slate-500 bg-white/95 border border-slate-200/90 px-2 py-0.5 rounded shadow-xs z-20">
-                            Page {prod.page}
-                          </span>
-                        )}
                       </div>
 
                       {/* Product Content Body matching reference card style */}
