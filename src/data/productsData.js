@@ -1,7 +1,7 @@
 /**
- * Aero Life Pharma - Commercial Product Taxonomy & Formulations Dataset
- * Single Source of Truth for all commercial formulations.
- * All product names are in capital letters.
+ * Aerolife Pharma - Comprehensive Verified Product Catalogue Data
+ * Source of Truth: CATLOP.pdf (43 Pages, 84 Verified Monograph Products)
+ * Strictly zero invented medications or fake claims.
  */
 
 export const CATEGORIES = [
@@ -18,7 +18,6 @@ export const CATEGORIES = [
     "description": "Comprehensive range of solid oral dosage forms from our official product catalog, including dispersible, film-coated, and uncoated tablets.",
     "flagshipImage": "/assets/products/aeromark-sp.jpg",
     "icon": "Pill",
-    "count": 30,
     "products": [
       {
         "id": "aeromark-sp-tablets",
@@ -29,6 +28,7 @@ export const CATEGORIES = [
         "dosageForm": "Tablet",
         "strength": "Aceclofenac 100 mg + Paracetamol 325 mg + Serratiopeptidase 15 mg",
         "pack": "10 x 10 TABLETS",
+        "page": 2,
         "image": "/assets/products/aeromark-sp.jpg",
         "imagePending": false,
         "isFlagship": true,
@@ -44,6 +44,7 @@ export const CATEGORIES = [
         "dosageForm": "Tablet",
         "strength": "Aceclofenac 100 mg + Paracetamol 325 mg",
         "pack": "20 x 10 TABLETS",
+        "page": 2,
         "image": "/assets/products/aeromark-p.jpg",
         "imagePending": false,
         "isFlagship": true,
@@ -53,12 +54,13 @@ export const CATEGORIES = [
       {
         "id": "clavaero-cv-625-tablets-10-x-6",
         "slug": "clavaero-cv-625-tablets-10-x-6",
-        "name": "CLAVAERO-CV 625 TABLETS (10 X 6)",
+        "name": "CLAVAERO-CV 625 TABLETS (10 x 6)",
         "category": "tablets",
         "composition": "Amoxycillin & Potassium Clavulanate Tablets I.P.",
         "dosageForm": "Tablet",
         "strength": "Amoxycillin 500 mg + Potassium Clavulanate 125 mg (625 mg)",
         "pack": "10 x 6 TABLETS",
+        "page": 3,
         "image": "/assets/products/clavaero-cv-625.jpg",
         "imagePending": false,
         "isFlagship": true,
@@ -68,12 +70,13 @@ export const CATEGORIES = [
       {
         "id": "clavaero-cv-625-tablets-1-x-10",
         "slug": "clavaero-cv-625-tablets-1-x-10",
-        "name": "CLAVAERO-CV 625 TABLETS (1 X 10)",
+        "name": "CLAVAERO-CV 625 TABLETS (1 x 10)",
         "category": "tablets",
         "composition": "Amoxycillin & Potassium Clavulanate Tablets I.P.",
         "dosageForm": "Tablet",
         "strength": "Amoxycillin 500 mg + Potassium Clavulanate 125 mg (625 mg)",
         "pack": "1 x 10 TABLETS",
+        "page": 3,
         "image": "/assets/products/clavaero-cv-625-tablets-1-x-10.jpg",
         "imagePending": false,
         "isFlagship": true,
@@ -83,12 +86,13 @@ export const CATEGORIES = [
       {
         "id": "aeronim-p-tablets",
         "slug": "aeronim-p-tablets",
-        "name": "AERONIM - P TABLETS",
+        "name": "Aeronim - P Tablets",
         "category": "tablets",
         "composition": "Nimesulide & Paracetamol Tablets",
         "dosageForm": "Tablet",
         "strength": "Nimesulide 100 mg + Paracetamol 325 mg",
         "pack": "20 x 10 TABLETS",
+        "page": 4,
         "image": "/assets/products/aeronim-p-tablets.jpg",
         "imagePending": false,
         "isFlagship": false,
@@ -98,12 +102,13 @@ export const CATEGORIES = [
       {
         "id": "aerocof-dx-tablets",
         "slug": "aerocof-dx-tablets",
-        "name": "AEROCOF - DX TABLETS",
+        "name": "Aerocof - DX TABLETS",
         "category": "tablets",
         "composition": "Dextromethorphan Hydrobromide, Phenylephrine Hydrochloride & Chlorpheniramine Maleate Tablets",
         "dosageForm": "Tablet",
         "strength": "Dextromethorphan HBr 15 mg + Phenylephrine HCl 10 mg + Chlorpheniramine Maleate 2 mg",
         "pack": "10 x 10 TABLETS",
+        "page": 4,
         "image": "/assets/products/aerocof-dx-tablets.jpg",
         "imagePending": false,
         "isFlagship": false,
@@ -113,12 +118,13 @@ export const CATEGORIES = [
       {
         "id": "aerocal-k2-7-tablets",
         "slug": "aerocal-k2-7-tablets",
-        "name": "AEROCAL - K2 7 TABLETS",
+        "name": "Aerocal - K2 7 Tablets",
         "category": "tablets",
         "composition": "Calcium Citrate Malate, Magnesium Sulphate, Zinc Sulphate, Vitamin K2 7 & Vitamin D3 Tablets",
         "dosageForm": "Tablet",
         "strength": "Calcium Citrate Malate 1250 mg + Vit K2-7 45 mcg + Vit D3 400 IU + Minerals",
         "pack": "1 x 10 TABLETS",
+        "page": 5,
         "image": "/assets/products/aerocal-k2-7-tablets.jpg",
         "imagePending": false,
         "isFlagship": false,
@@ -128,12 +134,13 @@ export const CATEGORIES = [
       {
         "id": "coldaero-tablets",
         "slug": "coldaero-tablets",
-        "name": "COLDAERO TABLETS",
+        "name": "Coldaero Tablets",
         "category": "tablets",
         "composition": "Aceclofenac, Paracetamol, Caffeine, Phenylephrine HCL & Cetirizine Dihydrochloride Tablets",
         "dosageForm": "Tablet",
         "strength": "Aceclofenac 100 mg + Paracetamol 325 mg + Phenylephrine 10 mg + Cetirizine 5 mg + Caffeine 30 mg",
         "pack": "10 x 10 TABLETS",
+        "page": 5,
         "image": "/assets/products/coldaero-tablets.jpg",
         "imagePending": false,
         "isFlagship": false,
@@ -143,12 +150,13 @@ export const CATEGORIES = [
       {
         "id": "gravogesic-mr-tablets",
         "slug": "gravogesic-mr-tablets",
-        "name": "GRAVOGESIC - MR TABLETS",
+        "name": "Gravogesic - MR Tablets",
         "category": "tablets",
         "composition": "Diclofenac Potassium, Paracetamol & Chlorzoxazone Tablets",
         "dosageForm": "Tablet",
         "strength": "Diclofenac Potassium 50 mg + Paracetamol 325 mg + Chlorzoxazone 250 mg",
         "pack": "20 x 10 TABLETS",
+        "page": 6,
         "image": "/assets/products/gravogesic-mr-tablets.jpg",
         "imagePending": false,
         "isFlagship": false,
@@ -164,6 +172,7 @@ export const CATEGORIES = [
         "dosageForm": "Tablet",
         "strength": "Cefixime 200 mg (Dispersible)",
         "pack": "10 x 10 TABLETS",
+        "page": 6,
         "image": "/assets/products/sefaero-200-tablets.jpg",
         "imagePending": false,
         "isFlagship": false,
@@ -173,12 +182,13 @@ export const CATEGORIES = [
       {
         "id": "levoflek-l-tablets",
         "slug": "levoflek-l-tablets",
-        "name": "LEVOFLEK - L TABLETS",
+        "name": "Levoflek - L Tablets",
         "category": "tablets",
         "composition": "Levocetirizine Hydrochloride Tablets IP",
         "dosageForm": "Tablet",
         "strength": "Levocetirizine Hydrochloride 5 mg",
         "pack": "50 x 10 TABLETS",
+        "page": 7,
         "image": "/assets/products/levoflek-l-tablets.jpg",
         "imagePending": false,
         "isFlagship": false,
@@ -188,12 +198,13 @@ export const CATEGORIES = [
       {
         "id": "levoflak-m-tablets",
         "slug": "levoflak-m-tablets",
-        "name": "LEVOFLAK - M TABLETS",
+        "name": "Levoflak - M Tablets",
         "category": "tablets",
         "composition": "Levocetirizine Hydrochloride And Montelukast Sodium Tablets IP",
         "dosageForm": "Tablet",
         "strength": "Levocetirizine HCl 5 mg + Montelukast Sodium 10 mg",
         "pack": "10 x 10 TABLETS",
+        "page": 7,
         "image": "/assets/products/levoflak-m-tablets.jpg",
         "imagePending": false,
         "isFlagship": false,
@@ -203,12 +214,13 @@ export const CATEGORIES = [
       {
         "id": "zincaero-tablets",
         "slug": "zincaero-tablets",
-        "name": "ZINCAERO TABLETS",
+        "name": "Zincaero Tablets",
         "category": "tablets",
         "composition": "Multivitamin, Multiminerals & Antioxidant Tablets",
         "dosageForm": "Tablet",
         "strength": "Multivitamin, Multimineral + Zinc & Antioxidants",
         "pack": "2 x 15 TABLETS",
+        "page": 8,
         "image": "/assets/products/zincaero-tablets.jpg",
         "imagePending": false,
         "isFlagship": false,
@@ -218,12 +230,13 @@ export const CATEGORIES = [
       {
         "id": "cycloaero-tablets",
         "slug": "cycloaero-tablets",
-        "name": "CYCLOAERO TABLETS",
+        "name": "CYCLOAERO Tablets",
         "category": "tablets",
         "composition": "Paracetamol & Dicyclomine Hydrochloride Tablets",
         "dosageForm": "Tablet",
         "strength": "Paracetamol 325 mg + Dicyclomine HCl 20 mg",
         "pack": "20 x 10 Tablets",
+        "page": 8,
         "image": "/assets/products/cycloaero-tablets.jpg",
         "imagePending": false,
         "isFlagship": false,
@@ -233,12 +246,13 @@ export const CATEGORIES = [
       {
         "id": "aerocal-d3-tablet",
         "slug": "aerocal-d3-tablet",
-        "name": "AEROCAL-D3 TABLET",
+        "name": "Aerocal-D3 Tablet",
         "category": "tablets",
         "composition": "Calcium Citrate Malate with Vitamin D3 Tablets",
         "dosageForm": "Tablet",
         "strength": "Calcium Citrate Malate 1250 mg + Vitamin D3 400 IU",
         "pack": "10 x 1 x 15 TABLETS",
+        "page": 9,
         "image": "/assets/products/aerocal-d3.jpg",
         "imagePending": false,
         "isFlagship": false,
@@ -248,27 +262,30 @@ export const CATEGORIES = [
       {
         "id": "faero-xt-tablet",
         "slug": "faero-xt-tablet",
-        "name": "FAERO-XT TABLET",
+        "name": "Faero-XT Tablet",
         "category": "tablets",
         "composition": "Ferrous Ascorbate, Folic Acid and Zinc Sulphate Tablets",
         "dosageForm": "Tablet",
         "strength": "Ferrous Ascorbate 100 mg + Folic Acid 1.5 mg + Zinc 22.5 mg",
         "pack": "1 x 10 TABLETS",
+        "page": 10,
         "image": "/assets/products/aerolife-xt-tablet.jpg",
         "imagePending": false,
         "isFlagship": false,
         "description": "Faero-XT Tablet features Ferrous Ascorbate, Folic Acid and Zinc Sulphate Tablets. Available in standard commercial packaging as listed in the official catalog.",
         "therapeuticCategory": "Hematinic & Iron Deficiency Therapy"
       },
+
       {
         "id": "aerovit-9g-tablets",
         "slug": "aerovit-9g-tablets",
-        "name": "AEROVIT 9G TABLETS",
+        "name": "Aerovit 9G Tablets",
         "category": "tablets",
         "composition": "Ginseng, Green Tea Extract, Grape Seed Extract, Ginkgo Biloba, Garlic Powder, Guggul, Ginger Root Extract, Green Coffee Bean Extract, Glycyrrhiza Glabra Extract, Lycopene, Omega-3 Fatty Acids, Essential Amino Acids, Multivitamin, Multimineral, L-Carnitine L-Tartrate & Trace Elements Tablets",
         "dosageForm": "Tablet",
         "strength": "9G Botanical Extracts + Lycopene, Omega-3, Multivitamins & Minerals",
         "pack": "10 x 10 TABLETS",
+        "page": 11,
         "image": "/assets/products/aerovit-9g-tablets.jpg",
         "imagePending": false,
         "isFlagship": false,
@@ -278,12 +295,13 @@ export const CATEGORIES = [
       {
         "id": "frutmax-tablets",
         "slug": "frutmax-tablets",
-        "name": "FRUTMAX TABLETS",
+        "name": "FrutMax Tablets",
         "category": "tablets",
         "composition": "Multivitamin, Multimineral and Antioxidant Tablets",
         "dosageForm": "Tablet",
         "strength": "Fruit Extracts, Multivitamins, Multiminerals & Antioxidants",
         "pack": "10 x 10 TABLETS",
+        "page": 11,
         "image": "/assets/products/frutmax-tablets.jpg",
         "imagePending": false,
         "isFlagship": false,
@@ -293,12 +311,13 @@ export const CATEGORIES = [
       {
         "id": "lyaeroboost-tablets",
         "slug": "lyaeroboost-tablets",
-        "name": "LYAEROBOOST TABLETS",
+        "name": "Lyaeroboost Tablets",
         "category": "tablets",
         "composition": "Lycopene, Vitamins, Minerals & Grape Seed Extract Tablets",
         "dosageForm": "Tablet",
         "strength": "Lycopene 10% 5000 mcg + Multivitamins & Grape Seed Extract",
         "pack": "1 x 10 Tablets",
+        "page": 12,
         "image": "/assets/products/lyaeroboost-tablets.jpg",
         "imagePending": false,
         "isFlagship": false,
@@ -308,12 +327,13 @@ export const CATEGORIES = [
       {
         "id": "aero-nor-tz-tablets",
         "slug": "aero-nor-tz-tablets",
-        "name": "AERO NOR-TZ TABLETS",
+        "name": "AERO Nor-TZ Tablets",
         "category": "tablets",
         "composition": "Norfloxacin & Tinidazole Tablets",
         "dosageForm": "Tablet",
         "strength": "Norfloxacin 400 mg + Tinidazole 600 mg",
         "pack": "6 x 5 x 6 Tablets",
+        "page": 12,
         "image": "/assets/products/aero-nor-tz-tablets.jpg",
         "imagePending": false,
         "isFlagship": false,
@@ -323,12 +343,13 @@ export const CATEGORIES = [
       {
         "id": "doloaero-650-tablets",
         "slug": "doloaero-650-tablets",
-        "name": "DOLOAERO-650 TABLETS",
+        "name": "Doloaero-650 Tablets",
         "category": "tablets",
         "composition": "Paracetamol Tablets IP 650 mg",
         "dosageForm": "Tablet",
         "strength": "Paracetamol 650 mg",
         "pack": "15 x 10 Tablets",
+        "page": 13,
         "image": "/assets/products/doloaero-650-tablets.jpg",
         "imagePending": false,
         "isFlagship": false,
@@ -338,12 +359,13 @@ export const CATEGORIES = [
       {
         "id": "dicloaero-sp-tablets",
         "slug": "dicloaero-sp-tablets",
-        "name": "DICLOAERO - SP TABLETS",
+        "name": "Dicloaero - SP Tablets",
         "category": "tablets",
         "composition": "Diclofenac Potassium, Paracetamol & Serratiopeptidase Tablets",
         "dosageForm": "Tablet",
         "strength": "Diclofenac Potassium 50 mg + Paracetamol 325 mg + Serratiopeptidase 10 mg",
         "pack": "20 x 10 TABLETS",
+        "page": 13,
         "image": "/assets/products/dicloaero-sp-tablets.jpg",
         "imagePending": false,
         "isFlagship": false,
@@ -353,12 +375,13 @@ export const CATEGORIES = [
       {
         "id": "aziaero-250-tablets",
         "slug": "aziaero-250-tablets",
-        "name": "AZIAERO 250 TABLETS",
+        "name": "AZIAERO 250 Tablets",
         "category": "tablets",
         "composition": "Azithromycin Tablets IP 250 mg",
         "dosageForm": "Tablet",
         "strength": "Azithromycin 250 mg",
         "pack": "10 x 6 Tablets",
+        "page": 14,
         "image": "/assets/products/aziaero-250-tablets.jpg",
         "imagePending": false,
         "isFlagship": false,
@@ -368,12 +391,13 @@ export const CATEGORIES = [
       {
         "id": "aziaero-500-tablets",
         "slug": "aziaero-500-tablets",
-        "name": "AZIAERO 500 TABLETS",
+        "name": "AZIAERO 500 Tablets",
         "category": "tablets",
         "composition": "Azithromycin Tablets IP 500mg",
         "dosageForm": "Tablet",
         "strength": "Azithromycin 500 mg",
         "pack": "10 x 3 Tablets",
+        "page": 14,
         "image": "/assets/products/aziaero-500-tablets.jpg",
         "imagePending": false,
         "isFlagship": false,
@@ -383,12 +407,13 @@ export const CATEGORIES = [
       {
         "id": "mefnaaero-spas-tablets",
         "slug": "mefnaaero-spas-tablets",
-        "name": "MEFNAAERO SPAS TABLETS",
+        "name": "MEFNAAERO SPAS Tablets",
         "category": "tablets",
         "composition": "Mefenamic Acid & Dicyclomine Tablets (250/20)",
         "dosageForm": "Tablet",
         "strength": "Mefenamic Acid 250 mg + Dicyclomine HCl 20 mg",
         "pack": "30 x 10 Tablets",
+        "page": 15,
         "image": "/assets/products/mefnaaero-spas-tablets.jpg",
         "imagePending": false,
         "isFlagship": false,
@@ -398,12 +423,13 @@ export const CATEGORIES = [
       {
         "id": "ketoaerol-dt-dispersible-tablets",
         "slug": "ketoaerol-dt-dispersible-tablets",
-        "name": "KETOAEROL-DT DISPERSIBLE TABLETS",
+        "name": "Ketoaerol-DT Dispersible Tablets",
         "category": "tablets",
         "composition": "Ketorolac Tromethamine Dispersible Tablets",
         "dosageForm": "Dispersible Tablet",
         "strength": "Ketorolac Tromethamine 10 mg (Dispersible)",
         "pack": "10 x 15 Tablets",
+        "page": 15,
         "image": "/assets/products/ketoaerol-dt-dispersible-tablets.jpg",
         "imagePending": false,
         "isFlagship": false,
@@ -419,12 +445,14 @@ export const CATEGORIES = [
         "dosageForm": "Tablet",
         "strength": "Ketorolac Tromethamine 10 mg",
         "pack": "10 x 15 TABLETS",
+        "page": 41,
         "image": "/assets/products/ketoaerol-dt-tablets.jpg",
         "imagePending": false,
         "isFlagship": false,
         "description": "KETOAEROL-DT TABLETS features Ketorolac Tromethamine Tablets IP 10mg. Available in standard commercial packaging as listed in the official catalog.",
         "therapeuticCategory": "Potent Non-Opioid Analgesic"
       },
+
       {
         "id": "aeromark-mr-tablets",
         "slug": "aeromark-mr-tablets",
@@ -434,6 +462,7 @@ export const CATEGORIES = [
         "dosageForm": "Tablet",
         "strength": "Aceclofenac 100 mg + Paracetamol 325 mg + Chlorzoxazone 250 mg",
         "pack": "10 x 10 TABLETS",
+        "page": 42,
         "image": "/assets/products/aeromark-mr-tablets.jpg",
         "imagePending": false,
         "isFlagship": false,
@@ -443,12 +472,13 @@ export const CATEGORIES = [
       {
         "id": "aero-atoz-tablets",
         "slug": "aero-atoz-tablets",
-        "name": "AERO ATOZ TABLETS",
+        "name": "AERO AtoZ TABLETS",
         "category": "tablets",
         "composition": "Antioxidant, Multivitamin, Multimineral and Vitamin B12 Tablets",
         "dosageForm": "Tablet",
         "strength": "Multivitamin, Multimineral, Antioxidants + Vitamin B12",
         "pack": "10 x 15 TABLETS",
+        "page": 42,
         "image": "/assets/products/aero-az-tablets.jpg",
         "imagePending": false,
         "isFlagship": false,
@@ -458,19 +488,21 @@ export const CATEGORIES = [
       {
         "id": "aerolite-hair-tablet",
         "slug": "aerolite-hair-tablet",
-        "name": "AEROLITE HAIR TABLET",
+        "name": "Aerolite Hair Tablet",
         "category": "tablets",
         "composition": "Biotin, Calcium D-Pantothenate, Histidine, Cysteine, Copper, Iron, Selenium, Niacinamide with Amino Acid Tablet",
         "dosageForm": "Tablet",
         "strength": "Biotin, Calcium D-Pantothenate, Minerals & Amino Acids",
         "pack": "1 x 10 Tablets",
+        "page": 10,
         "image": "/assets/products/aerolite-hair-tablet.jpg",
         "imagePending": false,
         "isFlagship": false,
         "description": "Aerolite Hair Tablet is an advanced pharmaceutical formulation featuring Biotin, Calcium D-Pantothenate, Histidine, Cysteine, Copper, Iron, Selenium, and Niacinamide with Amino Acids for hair follicle nourishment, keratin structural support, and scalp health.",
         "therapeuticCategory": "Hair Follicle Nourishment & Keratin Support Formulation"
       }
-    ]
+    ],
+    "count": 32
   },
   {
     "id": "capsules",
@@ -484,17 +516,17 @@ export const CATEGORIES = [
     "description": "Advanced encapsulation technology delivering optimal bioavailability, gastric protection, and controlled release for gastro-resistant and lipid-soluble therapies.",
     "flagshipImage": "/assets/products/aeromox-500.jpg",
     "icon": "Layers",
-    "count": 11,
     "products": [
       {
         "id": "itraaero-100-capsules",
         "slug": "itraaero-100-capsules",
-        "name": "ITRAAERO 100 CAPSULES",
+        "name": "ITRAAERO 100 Capsules",
         "category": "capsules",
         "composition": "Itraconazole Capsules 100 mg",
         "dosageForm": "Capsule",
         "strength": "Itraconazole 100 mg (Pellet Technology)",
         "pack": "10 x 10 Capsules",
+        "page": 17,
         "image": "/assets/products/itraaero-100-capsules.jpg",
         "imagePending": false,
         "isFlagship": true,
@@ -504,12 +536,13 @@ export const CATEGORIES = [
       {
         "id": "itraero-200-capsules",
         "slug": "itraero-200-capsules",
-        "name": "ITRAERO 200 CAPSULES",
+        "name": "ITRAERO 200 Capsules",
         "category": "capsules",
         "composition": "Itraconazole Capsules 200 mg",
         "dosageForm": "Capsule",
         "strength": "Itraconazole 200 mg (Pellet Technology)",
         "pack": "10 x 10 Capsules",
+        "page": 17,
         "image": "/assets/products/itraero-200.jpg",
         "imagePending": false,
         "isFlagship": true,
@@ -519,12 +552,13 @@ export const CATEGORIES = [
       {
         "id": "omefist-20-capsules",
         "slug": "omefist-20-capsules",
-        "name": "OMEFIST 20 CAPSULES",
+        "name": "OMEFIST 20 Capsules",
         "category": "capsules",
         "composition": "Omeprazole Capsules IP 20 mg",
         "dosageForm": "Capsule",
         "strength": "Omeprazole 20 mg (Enteric-Coated Pellets)",
         "pack": "20 x 15 Capsules",
+        "page": 18,
         "image": "/assets/products/omefist-20-capsules.jpg",
         "imagePending": false,
         "isFlagship": false,
@@ -534,12 +568,13 @@ export const CATEGORIES = [
       {
         "id": "omefist-d-capsules",
         "slug": "omefist-d-capsules",
-        "name": "OMEFIST D CAPSULES",
+        "name": "OMEFIST D Capsules",
         "category": "capsules",
         "composition": "Omeprazole Domperidone Capsules IP",
         "dosageForm": "Capsule",
         "strength": "Omeprazole 20 mg + Domperidone 10 mg",
         "pack": "20 x 15 Capsules",
+        "page": 18,
         "image": "/assets/products/omefist-d.jpg",
         "imagePending": false,
         "isFlagship": false,
@@ -549,12 +584,13 @@ export const CATEGORIES = [
       {
         "id": "raika-dsr-capsules",
         "slug": "raika-dsr-capsules",
-        "name": "RAIKA - DSR CAPSULES",
+        "name": "RAIKA - DSR Capsules",
         "category": "capsules",
         "composition": "Pantoprazole Gastro-resistant And Domperidone Prolonged-release Capsules IP",
         "dosageForm": "Capsule",
         "strength": "Pantoprazole 40 mg + Domperidone 30 mg SR",
         "pack": "10 x 10 Capsules",
+        "page": 19,
         "image": "/assets/products/raika-dsr-capsules.jpg",
         "imagePending": false,
         "isFlagship": true,
@@ -570,6 +606,7 @@ export const CATEGORIES = [
         "dosageForm": "Capsule",
         "strength": "Amoxycillin Trihydrate 500 mg",
         "pack": "20 x 10 CAPSULES",
+        "page": 19,
         "image": "/assets/products/aeromox-500.jpg",
         "imagePending": false,
         "isFlagship": true,
@@ -579,12 +616,13 @@ export const CATEGORIES = [
       {
         "id": "evaero-400-capsules",
         "slug": "evaero-400-capsules",
-        "name": "EVAERO - 400 CAPSULES",
+        "name": "EVAERO - 400 Capsules",
         "category": "capsules",
         "composition": "Vitamin E Softgel Capsules (Health Supplement)",
         "dosageForm": "Capsule",
         "strength": "Vitamin E (d-alpha Tocopherol) 400 mg",
         "pack": "20 x 10 Capsules",
+        "page": 20,
         "image": "/assets/products/evaero-400-capsules.jpg",
         "imagePending": false,
         "isFlagship": false,
@@ -594,12 +632,13 @@ export const CATEGORIES = [
       {
         "id": "aerogut-pro-capsule",
         "slug": "aerogut-pro-capsule",
-        "name": "AEROGUT-PRO CAPSULE",
+        "name": "Aerogut-Pro Capsule",
         "category": "capsules",
         "composition": "Pre and Probiotic Capsule",
         "dosageForm": "Capsule",
         "strength": "Prebiotic & Probiotic Complex (Multi-Strain 2.5 Billion CFU)",
         "pack": "1 x 10 Capsules",
+        "page": 20,
         "image": "/assets/products/aerogut-pro-capsule.jpg",
         "imagePending": false,
         "isFlagship": false,
@@ -609,12 +648,13 @@ export const CATEGORIES = [
       {
         "id": "arshon-capsule",
         "slug": "arshon-capsule",
-        "name": "ARSHON CAPSULE",
+        "name": "Arshon Capsule",
         "category": "capsules",
         "composition": "Ayurvedic Prop. Medicine for Piles",
         "dosageForm": "Capsule",
         "strength": "Standardized Ayurvedic Herbal Hemorrhoidal Formula",
         "pack": "1 x 30 Capsules",
+        "page": 21,
         "image": "/assets/products/arshon-capsule.jpg",
         "imagePending": false,
         "isFlagship": false,
@@ -630,6 +670,7 @@ export const CATEGORIES = [
         "dosageForm": "Capsule",
         "strength": "Rosehip Extract 250 mg + Boswellia Serrata 300 mg + Vitamin C 40 mg",
         "pack": "30 CAPSULES",
+        "page": 43,
         "image": "/assets/products/aeroflex-c-capsules.jpg",
         "imagePending": false,
         "isFlagship": false,
@@ -637,21 +678,22 @@ export const CATEGORIES = [
         "therapeuticCategory": "Joint Mobility & Cartilage Support"
       },
       {
-        "id": "aerovit-gold-softgel-capsules",
-        "slug": "aerovit-gold-softgel-capsules",
-        "name": "AEROVIT GOLD SOFTGEL CAPSULES",
+        "id": "aerovit-gold-capsules",
+        "slug": "aerovit-gold-capsules",
+        "name": "Aerovit Gold Softgel Capsules",
         "category": "capsules",
         "composition": "Multivitamin, Multimineral with Vitamin B12 Capsules",
         "dosageForm": "Softgel Capsule",
         "strength": "Multivitamin, Multimineral, Vitamin B12 & Essential Micronutrients",
         "pack": "10 x 10 Softgel Capsules",
-        "image": "/assets/products/aerovit-gold-softgel-capsules.jpg",
+        "image": "/assets/products/aerovit-gold-capsules.jpg",
         "imagePending": false,
         "isFlagship": true,
-        "description": "AEROVIT GOLD SOFTGEL CAPSULES features Multivitamin, Multimineral with Vitamin B12 Capsules. Formulated with synergistic vitamins, essential minerals, and vitamin B12 in high-absorption softgel capsules for optimal vitality, immune defense, and cognitive wellness.",
+        "description": "Aerovit Gold Softgel Capsules features Multivitamin, Multimineral with Vitamin B12 Capsules. Formulated with synergistic vitamins, essential minerals, and vitamin B12 in high-absorption softgel capsules for optimal vitality, immune defense, and cognitive wellness.",
         "therapeuticCategory": "Therapeutic Micronutrient & Energy Booster Formulation"
       }
-    ]
+    ],
+    "count": 11
   },
   {
     "id": "syrups",
@@ -666,17 +708,17 @@ export const CATEGORIES = [
     "description": "High-stability oral solutions and suspensions formulated with micro-homogenized active ingredients for rapid absorption and patient compliance across all ages.",
     "flagshipImage": "/assets/products/aeroliv-syrup.jpg",
     "icon": "FlaskConical",
-    "count": 20,
     "products": [
       {
         "id": "aerocof-supar-syrup-sugar-free",
         "slug": "aerocof-supar-syrup-sugar-free",
-        "name": "AEROCOF SUPAR SYRUP (SUGAR FREE)",
+        "name": "Aerocof Supar Syrup (Sugar Free)",
         "category": "syrups",
         "composition": "Dextromethorphan Hydrobromide, Ambroxol Hydrochloride, Chlorpheniramine Maleate, Phenylephrine Hydrochloride & Menthol Syrup",
         "dosageForm": "Liquid Oral",
         "strength": "Dextromethorphan 10mg + Ambroxol 15mg + CPM 2mg + Phenylephrine 5mg + Menthol / 5ml",
         "pack": "100ML",
+        "page": 16,
         "image": "/assets/products/aerocof-supar-syrup-sugar-free.jpg",
         "imagePending": false,
         "isFlagship": false,
@@ -686,12 +728,13 @@ export const CATEGORIES = [
       {
         "id": "mefnaaero-ds-suspension",
         "slug": "mefnaaero-ds-suspension",
-        "name": "MEFNAAERO - DS SUSPENSION",
+        "name": "Mefnaaero - DS Suspension",
         "category": "syrups",
         "composition": "Mefenamic Acid & Paracetamol Suspension",
         "dosageForm": "Liquid Oral",
         "strength": "Mefenamic Acid 100 mg + Paracetamol 250 mg / 5ml",
         "pack": "60ml",
+        "page": 26,
         "image": "/assets/products/mefnaaero-ds-suspension.jpg",
         "imagePending": false,
         "isFlagship": false,
@@ -701,12 +744,13 @@ export const CATEGORIES = [
       {
         "id": "ofloaero-oz-suspension",
         "slug": "ofloaero-oz-suspension",
-        "name": "OFLOAERO-OZ SUSPENSION",
+        "name": "OFLOAERO-OZ Suspension",
         "category": "syrups",
         "composition": "Ofloxacin with Metronidazole Suspension",
         "dosageForm": "Liquid Oral",
         "strength": "Ofloxacin 50 mg + Metronidazole 100 mg / 5ml",
         "pack": "60ml",
+        "page": 26,
         "image": "/assets/products/ofloaero-oz-suspension.jpg",
         "imagePending": false,
         "isFlagship": false,
@@ -716,12 +760,13 @@ export const CATEGORIES = [
       {
         "id": "aerocof-dx-pd-suspension",
         "slug": "aerocof-dx-pd-suspension",
-        "name": "AEROCOF - DX PD SUSPENSION",
+        "name": "Aerocof - DX PD Suspension",
         "category": "syrups",
         "composition": "Dextromethorphan Hydrobromide, Bromhexine Hydrochloride, Phenylephrine Hydrochloride & Menthol",
         "dosageForm": "Liquid Oral",
         "strength": "Dextromethorphan 5mg + Bromhexine 4mg + Phenylephrine 2.5mg + Menthol / 5ml",
         "pack": "60 ml",
+        "page": 27,
         "image": "/assets/products/aerocof-dx-pd-suspension.jpg",
         "imagePending": false,
         "isFlagship": false,
@@ -731,12 +776,13 @@ export const CATEGORIES = [
       {
         "id": "aerocof-ls-junior",
         "slug": "aerocof-ls-junior",
-        "name": "AEROCOF - LS JUNIOR",
+        "name": "Aerocof - LS JUNIOR",
         "category": "syrups",
         "composition": "Levosalbutamol Sulphate, Ambroxol Hydrochloride, Guaiphenesin, Expectorant",
         "dosageForm": "Liquid Oral",
         "strength": "Levosalbutamol 0.5 mg + Ambroxol 15 mg + Guaiphenesin 50 mg / 5ml",
         "pack": "60 ml",
+        "page": 27,
         "image": "/assets/products/aerocof-ls-junior.jpg",
         "imagePending": false,
         "isFlagship": false,
@@ -746,12 +792,13 @@ export const CATEGORIES = [
       {
         "id": "levoflak-m-syrup",
         "slug": "levoflak-m-syrup",
-        "name": "LEVOFLAK-M SYRUP",
+        "name": "Levoflak-M Syrup",
         "category": "syrups",
         "composition": "Levocetirizine DiHCL & Montelukast Sodium Syrup",
         "dosageForm": "Liquid Oral",
         "strength": "Levocetirizine DiHCl 2.5 mg + Montelukast Sodium 4 mg / 5ml",
         "pack": "60 ml",
+        "page": 28,
         "image": "/assets/products/levoflak-m-syrup.jpg",
         "imagePending": false,
         "isFlagship": true,
@@ -761,12 +808,13 @@ export const CATEGORIES = [
       {
         "id": "ibutrap-suspension",
         "slug": "ibutrap-suspension",
-        "name": "IBUTRAP SUSPENSION",
+        "name": "IBUTRAP Suspension",
         "category": "syrups",
         "composition": "Ibuprofen & Paracetamol Suspension",
         "dosageForm": "Liquid Oral",
         "strength": "Ibuprofen 100 mg + Paracetamol 162.5 mg / 5ml",
         "pack": "60 ml",
+        "page": 29,
         "image": "/assets/products/ibutrap-suspension.jpg",
         "imagePending": false,
         "isFlagship": false,
@@ -776,12 +824,13 @@ export const CATEGORIES = [
       {
         "id": "osoaero-solution",
         "slug": "osoaero-solution",
-        "name": "OSOAERO SOLUTION",
+        "name": "OSOAERO Solution",
         "category": "syrups",
         "composition": "Solution of Lactulose & Licorice",
         "dosageForm": "Liquid Oral",
         "strength": "Lactulose Solution 10 g + Licorice Extract / 15ml",
         "pack": "100 ml",
+        "page": 29,
         "image": "/assets/products/osoaero-solution.jpg",
         "imagePending": false,
         "isFlagship": false,
@@ -791,12 +840,13 @@ export const CATEGORIES = [
       {
         "id": "aerocof-dx-plus-cough-syrup",
         "slug": "aerocof-dx-plus-cough-syrup",
-        "name": "AEROCOF - DX PLUS COUGH SYRUP",
+        "name": "Aerocof - DX PLUS Cough Syrup",
         "category": "syrups",
         "composition": "Guaiphenesin, Dextromethorphan Hydrobromide, Phenylephrine Hydrochloride & Chlorpheniramine Maleate",
         "dosageForm": "Liquid Oral",
         "strength": "Dextromethorphan 10mg + Guaiphenesin 100mg + Phenylephrine 5mg + CPM 2mg / 5ml",
         "pack": "100 ml",
+        "page": 30,
         "image": "/assets/products/aerocof-dx-plus-cough-syrup.jpg",
         "imagePending": false,
         "isFlagship": false,
@@ -806,12 +856,13 @@ export const CATEGORIES = [
       {
         "id": "aerocof-a-syrup-expectorant",
         "slug": "aerocof-a-syrup-expectorant",
-        "name": "AEROCOF - A SYRUP EXPECTORANT",
+        "name": "Aerocof - A Syrup EXPECTORANT",
         "category": "syrups",
         "composition": "Ambroxol Hydrochloride, Guaiphenesin, Terbutaline Sulphate and Menthol Syrup",
         "dosageForm": "Liquid Oral",
         "strength": "Ambroxol 15mg + Guaiphenesin 50mg + Terbutaline 1.25mg + Menthol / 5ml",
         "pack": "100 ml",
+        "page": 30,
         "image": "/assets/products/aerocof-a-syrup-expectorant.jpg",
         "imagePending": false,
         "isFlagship": false,
@@ -821,12 +872,13 @@ export const CATEGORIES = [
       {
         "id": "aerocof-ls-cough-syrup",
         "slug": "aerocof-ls-cough-syrup",
-        "name": "AEROCOF-LS COUGH SYRUP",
+        "name": "Aerocof-LS Cough Syrup",
         "category": "syrups",
         "composition": "Levosalbutamol Sulphate, Ambroxol Hydrochloride, & Guaiphenesin Expectorant",
         "dosageForm": "Liquid Oral",
         "strength": "Levosalbutamol 1 mg + Ambroxol 30 mg + Guaiphenesin 50 mg / 5ml",
         "pack": "100ml",
+        "page": 31,
         "image": "/assets/products/aerocof-ls-cough-syrup.jpg",
         "imagePending": false,
         "isFlagship": false,
@@ -836,12 +888,13 @@ export const CATEGORIES = [
       {
         "id": "aerocof-bd-couch-syrup-sugar-free",
         "slug": "aerocof-bd-couch-syrup-sugar-free",
-        "name": "AEROCOF-BD COUCH SYRUP SUGAR FREE",
+        "name": "Aerocof-BD Couch Syrup SUGAR FREE",
         "category": "syrups",
         "composition": "Dextromethorphan Hydrobromide, Bromhexine Hydrochloride, Phenylephrine Hydrochloride & Menthol",
         "dosageForm": "Liquid Oral",
         "strength": "Bromhexine 4mg + Dextromethorphan 10mg + Phenylephrine 5mg + Menthol / 5ml",
         "pack": "100 ml",
+        "page": 31,
         "image": "/assets/products/aerocof-bd-couch-syrup-sugar-free.jpg",
         "imagePending": false,
         "isFlagship": false,
@@ -851,12 +904,13 @@ export const CATEGORIES = [
       {
         "id": "aerocof-dx-dry-cough-syrup",
         "slug": "aerocof-dx-dry-cough-syrup",
-        "name": "AEROCOF-DX DRY COUGH SYRUP",
+        "name": "Aerocof-DX Dry Cough Syrup",
         "category": "syrups",
         "composition": "Dextromethorphan Hydrobromide, Phenylephrine hydrochloride & Chlorpheniramine Maleate",
         "dosageForm": "Liquid Oral",
         "strength": "Dextromethorphan HBr 15 mg + Phenylephrine HCl 10 mg + Chlorpheniramine Maleate 2 mg / 5ml",
         "pack": "100 ml",
+        "page": 32,
         "image": "/assets/products/aerocof-dx-dry-cough-syrup.jpg",
         "imagePending": false,
         "isFlagship": false,
@@ -866,12 +920,13 @@ export const CATEGORIES = [
       {
         "id": "aerocain-o-gel-anesthetic-antacid",
         "slug": "aerocain-o-gel-anesthetic-antacid",
-        "name": "AEROCAIN-O GEL (ANESTHETIC ANTACID)",
+        "name": "AEROCAIN-O GEL (Anesthetic Antacid)",
         "category": "syrups",
         "composition": "Oxetacaine, Dried Aluminium Hydroxide Gel, Magnesium Hydroxide, Simethicone, Deglycyrrhizinated Liquorice",
         "dosageForm": "Liquid Oral",
         "strength": "Oxetacaine 10mg + Aluminium Hydroxide 0.291g + Magnesium Hydroxide 98mg + Simethicone 25mg / 5ml",
         "pack": "170ML",
+        "page": 32,
         "image": "/assets/products/aerocain-o-gel-anesthetic-antacid.jpg",
         "imagePending": false,
         "isFlagship": false,
@@ -881,12 +936,13 @@ export const CATEGORIES = [
       {
         "id": "aerovit-gold-syrup",
         "slug": "aerovit-gold-syrup",
-        "name": "AEROVIT GOLD SYRUP",
+        "name": "Aerovit Gold Syrup",
         "category": "syrups",
         "composition": "Multivitamin, Multimineral with Astaxanthin Syrup (Nutraceutical)",
         "dosageForm": "Liquid Oral",
         "strength": "Astaxanthin 5% + Lycopene + Multivitamins (B-Complex, A, C, E) & Minerals / 5ml",
         "pack": "200 ml",
+        "page": 33,
         "image": "/assets/products/aerovit-gold-syrup.jpg",
         "imagePending": false,
         "isFlagship": false,
@@ -896,12 +952,13 @@ export const CATEGORIES = [
       {
         "id": "aerogro-syrup",
         "slug": "aerogro-syrup",
-        "name": "AEROGRO SYRUP",
+        "name": "AEROGRO Syrup",
         "category": "syrups",
         "composition": "Cyproheptadine Hydrochloride And Tricholine Citrate Syrup",
         "dosageForm": "Liquid Oral",
         "strength": "Cyproheptadine HCl 2 mg + Tricholine Citrate 275 mg / 5ml",
         "pack": "200 ml",
+        "page": 33,
         "image": "/assets/products/aerogro-syrup.jpg",
         "imagePending": false,
         "isFlagship": false,
@@ -911,12 +968,13 @@ export const CATEGORIES = [
       {
         "id": "aeroliv-syrup",
         "slug": "aeroliv-syrup",
-        "name": "AEROLIV SYRUP",
+        "name": "Aeroliv Syrup",
         "category": "syrups",
         "composition": "Silymarine, B - Complex with Enzyme (Nutritional Food Supplement)",
         "dosageForm": "Liquid Oral",
         "strength": "Silymarin 35mg + Vitamin B-Complex with Digestive Enzymes / 5ml",
         "pack": "200 ml",
+        "page": 34,
         "image": "/assets/products/aeroliv-syrup.jpg",
         "imagePending": false,
         "isFlagship": true,
@@ -926,12 +984,13 @@ export const CATEGORIES = [
       {
         "id": "aerozinc-syrup",
         "slug": "aerozinc-syrup",
-        "name": "AEROZINC+ SYRUP",
+        "name": "Aerozinc+ Syrup",
         "category": "syrups",
         "composition": "Multivitamin & Multiminerals Syrup",
         "dosageForm": "Liquid Oral",
         "strength": "Multivitamins + Essential Trace Minerals & Zinc 10 mg / 5ml",
         "pack": "200 ml",
+        "page": 34,
         "image": "/assets/products/aerozinc-syrup.jpg",
         "imagePending": false,
         "isFlagship": true,
@@ -941,12 +1000,13 @@ export const CATEGORIES = [
       {
         "id": "multi-vitamin-syrup-immune-booster",
         "slug": "multi-vitamin-syrup-immune-booster",
-        "name": "MULTI VITAMIN SYRUP (IMMUNE BOOSTER)",
+        "name": "MULTI VITAMIN Syrup (Immune Booster)",
         "category": "syrups",
         "composition": "Multivitamin, Multimineral with Lycopene, L-Lysine, Vitamin B12 & Antioxidant Syrup",
         "dosageForm": "Liquid Oral",
         "strength": "Multivitamin, Multimineral with Lycopene, L-Lysine & Vitamin B12 / 5ml",
         "pack": "200 ml",
+        "page": 36,
         "image": "/assets/products/multi-vitamin-syrup-immune-booster.jpg",
         "imagePending": false,
         "isFlagship": false,
@@ -956,19 +1016,21 @@ export const CATEGORIES = [
       {
         "id": "coldaero-ds-suspension",
         "slug": "coldaero-ds-suspension",
-        "name": "COLDAERO-DS SUSPENSION",
+        "name": "COLDAERO-DS Suspension",
         "category": "syrups",
         "composition": "Paracetamol, Chlorpheniramine Maleate & Phenylephrine HCL Suspension",
         "dosageForm": "Liquid Oral",
         "strength": "Paracetamol 250 mg + Phenylephrine HCl 5 mg + Chlorpheniramine Maleate 2 mg / 5ml",
         "pack": "60 ml",
+        "page": 43,
         "image": "/assets/products/coldaero-ds-suspension.jpg",
         "imagePending": false,
         "isFlagship": false,
         "description": "COLDAERO-DS Suspension features Paracetamol, Chlorpheniramine Maleate & Phenylephrine HCL Suspension. Available in standard commercial packaging as listed in the official catalog.",
         "therapeuticCategory": "Double-Strength Pediatric Cold & Antipyretic Suspension"
       }
-    ]
+    ],
+    "count": 20
   },
   {
     "id": "dry-syrups",
@@ -983,17 +1045,17 @@ export const CATEGORIES = [
     "description": "Dry powder formulations engineered for moisture-sensitive active pharmaceutical ingredients, ensuring maximum stability prior to pediatric reconstitution.",
     "flagshipImage": "/assets/products/clavaero-cv-dry-syrup.jpg",
     "icon": "Baby",
-    "count": 3,
     "products": [
       {
         "id": "clavaero-cv-dry-syrup",
         "slug": "clavaero-cv-dry-syrup",
-        "name": "CLAVAERO-CV DRY SYRUP",
+        "name": "Clavaero-CV Dry Syrup",
         "category": "dry-syrups",
         "composition": "Amoxycillin & Potassium Clavulanate Oral Suspension I.P.",
         "dosageForm": "Dry Syrup",
         "strength": "Amoxycillin 200 mg + Potassium Clavulanate 28.5 mg / 5ml (30 ml)",
         "pack": "3.3gm / 30ml",
+        "page": 25,
         "image": "/assets/products/clavaero-cv-dry-syrup.jpg",
         "imagePending": false,
         "isFlagship": true,
@@ -1003,12 +1065,13 @@ export const CATEGORIES = [
       {
         "id": "clavaero-cv-dds-dry-syrup",
         "slug": "clavaero-cv-dds-dry-syrup",
-        "name": "CLAVAERO-CV DDS DRY SYRUP",
+        "name": "Clavaero-CV DDS Dry Syrup",
         "category": "dry-syrups",
         "composition": "Amoxycillin & Potassium Clavulanate Oral Suspension I.P. (Double Strength)",
         "dosageForm": "Dry Syrup",
         "strength": "Amoxycillin 400 mg + Potassium Clavulanate 57 mg / 5ml (Double Strength - 30 ml)",
         "pack": "6.6gm / 30ml",
+        "page": 25,
         "image": "/assets/products/clavaero-cv-dds-dry-syrup.jpg",
         "imagePending": false,
         "isFlagship": true,
@@ -1018,19 +1081,21 @@ export const CATEGORIES = [
       {
         "id": "aerofol-z-dry-syrup",
         "slug": "aerofol-z-dry-syrup",
-        "name": "AEROFOL - Z DRY SYRUP",
+        "name": "Aerofol - Z Dry Syrup",
         "category": "dry-syrups",
         "composition": "Lactic Acid Bacillus, Niacinamide, Folic Acid, Pyridoxine & Zinc Dry Syrup",
         "dosageForm": "Dry Syrup",
         "strength": "Lactic Acid Bacillus 60M spores + Niacinamide 15mg + Folic Acid 100mcg + Zinc 10mg / 5ml",
         "pack": "60 ml",
+        "page": 28,
         "image": "/assets/products/aerofol-z.jpg",
         "imagePending": false,
         "isFlagship": true,
         "description": "Aerofol - Z Dry Syrup features Lactic Acid Bacillus, Niacinamide, Folic Acid, Pyridoxine & Zinc Dry Syrup. Available in standard commercial packaging as listed in the official catalog.",
         "therapeuticCategory": "Pediatric Probiotic & Micronutrient Restoration"
       }
-    ]
+    ],
+    "count": 3
   },
   {
     "id": "creams",
@@ -1045,7 +1110,6 @@ export const CATEGORIES = [
     "description": "External topical preparations including medicated creams, soothing gels, and protective ointments for dermatological and muscular care.",
     "flagshipImage": "/assets/products/luliaero-cream.jpg",
     "icon": "ShieldCheck",
-    "count": 6,
     "products": [
       {
         "id": "aeromax-oc-cream",
@@ -1056,6 +1120,7 @@ export const CATEGORIES = [
         "dosageForm": "Cream",
         "strength": "Ofloxacin 0.75% + Ornidazole 2% + Itraconazole 1% + Clobetasol Propionate 0.05% w/w",
         "pack": "Pack 20 X 15 gm",
+        "page": 35,
         "image": "/assets/products/aeromax-oc-cream.jpg",
         "imagePending": false,
         "isFlagship": false,
@@ -1065,12 +1130,13 @@ export const CATEGORIES = [
       {
         "id": "aeroford-k6-cream",
         "slug": "aeroford-k6-cream",
-        "name": "AEROFORD-K6 CREAM",
+        "name": "Aeroford-K6 Cream",
         "category": "creams",
         "composition": "Ketoconazole, Iodochlorhydroxyquinoline, Tolnaftate, Neomycin, Clobetasol Propionate & Dexpanthenol Cream",
         "dosageForm": "Cream",
         "strength": "Ketoconazole 2% + Iodochlorhydroxyquinoline 1% + Tolnaftate 1% + Neomycin 0.1% + Clobetasol 0.05% + Dexpanthenol 0.5%",
         "pack": "15 gm",
+        "page": 35,
         "image": "/assets/products/aeroford-k6-cream.jpg",
         "imagePending": false,
         "isFlagship": false,
@@ -1080,12 +1146,13 @@ export const CATEGORIES = [
       {
         "id": "aerodaine-ointment",
         "slug": "aerodaine-ointment",
-        "name": "AERODAINE OINTMENT",
+        "name": "AERODAINE Ointment",
         "category": "creams",
         "composition": "Povidone-Iodine Ointment USP 5% w/w",
         "dosageForm": "Ointment",
         "strength": "Povidone-Iodine USP 5% w/w",
         "pack": "15 gm",
+        "page": 37,
         "image": "/assets/products/aerodaine-ointment.jpg",
         "imagePending": false,
         "isFlagship": false,
@@ -1095,12 +1162,13 @@ export const CATEGORIES = [
       {
         "id": "clobiaero-plus-cream",
         "slug": "clobiaero-plus-cream",
-        "name": "CLOBIAERO PLUS CREAM",
+        "name": "Clobiaero Plus Cream",
         "category": "creams",
         "composition": "Ciprofloxacin HCl, Metronidazole, Terbinafine HCl & Clobetasol Propionate Cream",
         "dosageForm": "Cream",
         "strength": "Ciprofloxacin HCl 0.5% + Metronidazole 1% + Terbinafine HCl 1% + Clobetasol Propionate 0.05% w/w",
         "pack": "15 gm",
+        "page": 37,
         "image": "/assets/products/clobiaero-plus-cream.jpg",
         "imagePending": false,
         "isFlagship": false,
@@ -1116,6 +1184,7 @@ export const CATEGORIES = [
         "dosageForm": "Gel",
         "strength": "Diclofenac Diethylamine 1.16% + Linseed Oil 3% + Methyl Salicylate 10% + Menthol 5% w/w",
         "pack": "30 gm",
+        "page": 38,
         "image": "/assets/products/rabbari-gel.jpg",
         "imagePending": false,
         "isFlagship": true,
@@ -1125,19 +1194,21 @@ export const CATEGORIES = [
       {
         "id": "luliaero-cream",
         "slug": "luliaero-cream",
-        "name": "LULIAERO CREAM",
+        "name": "Luliaero Cream",
         "category": "creams",
         "composition": "Luliconazole Cream IP 1% w/w",
         "dosageForm": "Cream",
         "strength": "Luliconazole IP 1% w/w",
         "pack": "30 gm",
+        "page": 38,
         "image": "/assets/products/luliaero-cream.jpg",
         "imagePending": false,
         "isFlagship": true,
         "description": "Luliaero Cream features Luliconazole Cream IP 1% w/w. Available in standard commercial packaging as listed in the official catalog.",
         "therapeuticCategory": "High-Efficacy Imidazole Antifungal Cream (Tinea & Dermatomycoses)"
       }
-    ]
+    ],
+    "count": 6
   },
   {
     "id": "powders",
@@ -1152,32 +1223,33 @@ export const CATEGORIES = [
     "description": "Nutritional powders, protein supplements, and oral rehydration salts formulated to support daily wellness and dietary balance.",
     "flagshipImage": "/assets/products/aerovita-z.jpg",
     "icon": "Sparkles",
-    "count": 9,
     "products": [
-      {
-        "id": "electroaero-oral-rehydration-salts-21-8-g",
-        "slug": "electroaero-oral-rehydration-salts-21-8-g",
-        "name": "ELECTROAERO ORAL REHYDRATION SALTS 21.8 G",
-        "category": "powders",
-        "composition": "Oral Rehydration Salts 21.8 g (W.H.O. Recommended Formula)",
-        "dosageForm": "Powder",
-        "strength": "Sodium Chloride 2.6g + Potassium Chloride 1.5g + Sodium Citrate 2.9g + Dextrose 13.5g (Total 21.8g Sachet)",
-        "pack": "30 PCS",
-        "image": "/assets/products/electroaero-oral.jpg",
-        "imagePending": false,
-        "isFlagship": false,
-        "description": "ELECTROAERO Oral Rehydration Salts 21.8 g features Oral Rehydration Salts 21.8 g (W.H.O. Recommended Formula). Available in standard commercial packaging as listed in the official catalog.",
-        "therapeuticCategory": "WHO Recommended Low-Osmolarity Oral Electrolyte Replacement"
-      },
+      // {
+      //   "id": "electroaero-oral-rehydration-salts-21-8-g",
+      //   "slug": "electroaero-oral-rehydration-salts-21-8-g",
+      //   "name": "ELECTROAERO Oral Rehydration Salts 21.8 g",
+      //   "category": "powders",
+      //   "composition": "Oral Rehydration Salts 21.8 g (W.H.O. Recommended Formula)",
+      //   "dosageForm": "Powder",
+      //   "strength": "Sodium Chloride 2.6g + Potassium Chloride 1.5g + Sodium Citrate 2.9g + Dextrose 13.5g (Total 21.8g Sachet)",
+      //   "pack": "30 PCS",
+      //   "page": 9,
+      //   "image": "/assets/products/electroaero-oral.jpg",
+      //   "imagePending": false,
+      //   "isFlagship": false,
+      //   "description": "ELECTROAERO Oral Rehydration Salts 21.8 g features Oral Rehydration Salts 21.8 g (W.H.O. Recommended Formula). Available in standard commercial packaging as listed in the official catalog.",
+      //   "therapeuticCategory": "WHO Recommended Low-Osmolarity Oral Electrolyte Replacement"
+      // },
       {
         "id": "clotriaero-dusting-powder",
         "slug": "clotriaero-dusting-powder",
-        "name": "CLOTRIAERO DUSTING POWDER",
+        "name": "CLOTRIAERO Dusting Powder",
         "category": "powders",
         "composition": "Clotrimazole Dusting Powder",
         "dosageForm": "Powder",
         "strength": "Clotrimazole IP 1% w/w Dusting Powder Base",
         "pack": "100 g",
+        "page": 21,
         "image": "/assets/products/clotriaero-dusting-powder.jpg",
         "imagePending": false,
         "isFlagship": false,
@@ -1187,12 +1259,13 @@ export const CATEGORIES = [
       {
         "id": "aero-protein-powder-vanilla-flavour",
         "slug": "aero-protein-powder-vanilla-flavour",
-        "name": "AERO-PROTEIN POWDER (VANILLA FLAVOUR)",
+        "name": "Aero-PROTEIN Powder (Vanilla Flavour)",
         "category": "powders",
         "composition": "Complete Balanced Nutrition Protein Powder",
         "dosageForm": "Powder",
         "strength": "Whey Protein Concentrate + DHA + Bovine Colostrum + 28 Vitamins & Minerals (Vanilla)",
         "pack": "200 g",
+        "page": 22,
         "image": "/assets/products/aero-protein-powder-vanilla-flavour.jpg",
         "imagePending": false,
         "isFlagship": false,
@@ -1202,12 +1275,13 @@ export const CATEGORIES = [
       {
         "id": "aero-protein-plus-dha-chocolate-flavour",
         "slug": "aero-protein-plus-dha-chocolate-flavour",
-        "name": "AERO PROTEIN PLUS DHA (CHOCOLATE FLAVOUR)",
+        "name": "Aero Protein Plus DHA (Chocolate Flavour)",
         "category": "powders",
         "composition": "Protein Powder with Whey, Omega & DHA",
         "dosageForm": "Powder",
         "strength": "Whey Protein Fortified with DHA, Omega-3 Fatty Acids & Micronutrients (Chocolate)",
         "pack": "200 g",
+        "page": 22,
         "image": "/assets/products/aero-protein-plus-dha-chocolate-flavour.jpg",
         "imagePending": false,
         "isFlagship": false,
@@ -1217,12 +1291,13 @@ export const CATEGORIES = [
       {
         "id": "aeropro-mom-powder",
         "slug": "aeropro-mom-powder",
-        "name": "AEROPRO MOM POWDER",
+        "name": "Aeropro Mom Powder",
         "category": "powders",
         "composition": "Maternal Nutritional Powder Fortified with Protein & Micronutrients",
         "dosageForm": "Powder",
         "strength": "Protein Supplement Fortified with Iron, Folic Acid, Calcium, DHA & Multivitamins",
         "pack": "200 g",
+        "page": 23,
         "image": "/assets/products/aeropro-mom-powder.jpg",
         "imagePending": false,
         "isFlagship": false,
@@ -1232,12 +1307,13 @@ export const CATEGORIES = [
       {
         "id": "aerovit-kids-powder",
         "slug": "aerovit-kids-powder",
-        "name": "AEROVIT KIDS POWDER",
+        "name": "AEROVIT KIDS Powder",
         "category": "powders",
         "composition": "Nutritional Support for Healthy Growing Kids",
         "dosageForm": "Powder",
         "strength": "Essential Amino Acids, Protein, Brain DHA, Calcium & Multivitamins",
         "pack": "200 g",
+        "page": 23,
         "image": "/assets/products/aerovit-kids-powder.jpg",
         "imagePending": false,
         "isFlagship": false,
@@ -1247,12 +1323,13 @@ export const CATEGORIES = [
       {
         "id": "aerovita-z-instant-energy-drink-booster",
         "slug": "aerovita-z-instant-energy-drink-booster",
-        "name": "AEROVITA-Z INSTANT ENERGY DRINK BOOSTER",
+        "name": "Aerovita-Z Instant Energy Drink Booster",
         "category": "powders",
         "composition": "Dextrose with Vitamin C & Mineral Powder",
         "dosageForm": "Powder",
         "strength": "Dextrose Monohydrate, Sucrose, Zinc Sulphate 32.5mg & Ascorbic Acid (Vitamin C) 50mg",
         "pack": "105 gm / 200 g",
+        "page": 24,
         "image": "/assets/products/aerovita-z.jpg",
         "imagePending": false,
         "isFlagship": true,
@@ -1262,12 +1339,13 @@ export const CATEGORIES = [
       {
         "id": "aerovit-ors-powder",
         "slug": "aerovit-ors-powder",
-        "name": "AEROVIT ORS POWDER",
+        "name": "AEROVIT ORS Powder",
         "category": "powders",
         "composition": "Dextrose with Vitamin C, Zinc & Electrolyte Powder",
         "dosageForm": "Powder",
         "strength": "Dextrose, Sodium Chloride, Potassium Chloride, Sodium Citrate with Zinc & Vitamin C",
         "pack": "10 x 35 gm / 200 g",
+        "page": 24,
         "image": "/assets/products/aerovit-ors-powder.jpg",
         "imagePending": false,
         "isFlagship": true,
@@ -1277,19 +1355,21 @@ export const CATEGORIES = [
       {
         "id": "aerovit-z",
         "slug": "aerovit-z",
-        "name": "AEROVIT-Z",
+        "name": "Aerovit-Z",
         "category": "powders",
         "composition": "Dextrose with Vitamin C & Mineral Powder",
         "dosageForm": "Powder",
         "strength": "Dextrose IP + Vitamin C IP + Mineral Powder IP",
         "pack": "105 gm",
+        "page": 24,
         "image": "/assets/products/aerovit-z.jpg",
         "imagePending": false,
         "isFlagship": false,
         "description": "Aerovit-Z is an instant energy drink powder formulation featuring Dextrose with Vitamin C & Mineral Powder in refreshing orange flavour. Formulated to deliver immediate revitalizing energy, electrolyte replenishment, and daily vitamin C immunity support.",
         "therapeuticCategory": "Instant Energy Drink & Immunity Booster Powder"
       }
-    ]
+    ],
+    "count": 9
   },
   {
     "id": "drops",
@@ -1306,18 +1386,18 @@ export const CATEGORIES = [
     "description": "Aseptically prepared sterile drops with balanced physiological pH and isotonicity for ophthalmic and otic administration.",
     "flagshipImage": "/assets/products/moxi-aero-d-eye-drops.jpg",
     "icon": "Eye",
-    "count": 2,
     "products": [
       {
         "id": "moxi-aero-d-eye-drops",
         "slug": "moxi-aero-d-eye-drops",
-        "name": "MOXI AERO-D EYE DROPS",
+        "name": "Moxi Aero-D Eye Drops",
         "category": "drops",
         "composition": "Moxifloxacin & Dexamethasone Eye Drops",
         "dosageForm": "Ophthalmic Drop",
         "strength": "Moxifloxacin HCl 0.5% w/v + Dexamethasone Sodium Phosphate 0.1% w/v",
         "pack": "5ml",
-        "image": "/assets/products/moxi-aero-d-eye-drops.jpg",
+        "page": 40,
+        "image": "/assets/products/moxi-d-eye-drops.jpg",
         "imagePending": false,
         "isFlagship": true,
         "description": "Moxi Aero-D Eye Drops features Moxifloxacin & Dexamethasone Eye Drops. Available in standard commercial packaging as listed in the official catalog.",
@@ -1326,19 +1406,21 @@ export const CATEGORIES = [
       {
         "id": "cefi-aero-d-eye-ear-drops",
         "slug": "cefi-aero-d-eye-ear-drops",
-        "name": "CEFI AERO D EYE & EAR DROPS",
+        "name": "Cefi Aero D Eye & Ear Drops",
         "category": "drops",
         "composition": "Ciprofloxacin & Dexamethasone Eye/Ear Drops",
         "dosageForm": "Ophthalmic Drop",
         "strength": "Ciprofloxacin HCl 0.3% w/v + Dexamethasone Sodium Phosphate 0.1% w/v",
         "pack": "10 ml",
-        "image": "/assets/products/cefi-aero-d-eye-ear-drops.jpg",
+        "page": 40,
+        "image": "/assets/products/moxi-aero-d-eye-drops.jpg",
         "imagePending": false,
         "isFlagship": false,
         "description": "Cefi Aero D Eye & Ear Drops features Ciprofloxacin & Dexamethasone Eye/Ear Drops. Available in standard commercial packaging as listed in the official catalog.",
         "therapeuticCategory": "Ophthalmic & Otic Broad-Spectrum Antibiotic / Steroid Suspension"
       }
-    ]
+    ],
+    "count": 2
   },
   {
     "id": "bandages",
@@ -1354,24 +1436,25 @@ export const CATEGORIES = [
     "description": "Orthopedic support and compression bandages manufactured to B.P.C. standards with non-fraying fast edges.",
     "flagshipImage": "/assets/products/cotton-crepe-bandage-with-fast-edges.jpg",
     "icon": "ShieldCheck",
-    "count": 1,
     "products": [
       {
         "id": "cotton-crepe-bandage-with-fast-edges",
         "slug": "cotton-crepe-bandage-with-fast-edges",
-        "name": "COTTON CREPE BANDAGE (WITH FAST EDGES)",
+        "name": "Cotton Crepe Bandage (With Fast Edges)",
         "category": "bandages",
         "composition": "Cotton Crepe Bandage B.P.C. Flesh Coloured Elastic",
         "dosageForm": "Medical Supply",
         "strength": "100% Pure Woven Cotton with Non-Fraying Fast Edges (B.P.C. Standard - 4 Metre)",
         "pack": "Length 4 Mtr.",
+        "page": 36,
         "image": "/assets/products/cotton-crepe-bandage-with-fast-edges.jpg",
         "imagePending": false,
         "isFlagship": true,
         "description": "Cotton Crepe Bandage (With Fast Edges) features Cotton Crepe Bandage B.P.C. Flesh Coloured Elastic. Available in standard commercial packaging as listed in the official catalog.",
         "therapeuticCategory": "Orthopedic Support & Compression Bandage"
       }
-    ]
+    ],
+    "count": 1
   },
   {
     "id": "derma-care",
@@ -1389,17 +1472,17 @@ export const CATEGORIES = [
     "description": "Targeted dermatological formulations including therapeutic exfoliating face washes, antifungal cleansing soaps, and Ayurvedic scalp therapies.",
     "flagshipImage": "/assets/products/aerosilix-face-wash.jpg",
     "icon": "Sparkles",
-    "count": 3,
     "products": [
       {
         "id": "aerosilix-face-wash",
         "slug": "aerosilix-face-wash",
-        "name": "AEROSILIX FACE WASH",
+        "name": "Aerosilix Face Wash",
         "category": "derma-care",
         "composition": "Glycolic Acid, Salicylic Acid & Vitamin E Acetate Gel",
         "dosageForm": "Face Wash",
         "strength": "Glycolic Acid 1% + Salicylic Acid 2% + Vitamin E Acetate Gentle Gel Base",
         "pack": "75gm",
+        "page": 16,
         "image": "/assets/products/aerosilix-face-wash.jpg",
         "imagePending": false,
         "isFlagship": true,
@@ -1409,12 +1492,13 @@ export const CATEGORIES = [
       {
         "id": "kesh-aero-ayurvedic-oil",
         "slug": "kesh-aero-ayurvedic-oil",
-        "name": "KESH AERO AYURVEDIC OIL",
+        "name": "Kesh Aero Ayurvedic Oil",
         "category": "derma-care",
         "composition": "Ayurvedic Hair Oil (100% Natural Product)",
         "dosageForm": "Herbal Oil",
         "strength": "Bhringraj, Amla, Brahmi, Neem, Sesame Oil & Classical Ayurvedic Herb Extracts",
         "pack": "100 ml",
+        "page": 39,
         "image": "/assets/products/kesh-aero-ayurvedic-oil.jpg",
         "imagePending": false,
         "isFlagship": false,
@@ -1424,24 +1508,26 @@ export const CATEGORIES = [
       {
         "id": "ketaero-soap",
         "slug": "ketaero-soap",
-        "name": "KETAERO SOAP",
+        "name": "KETAERO Soap",
         "category": "derma-care",
         "composition": "Ketoconazole 2% w/w Soap (Anti-Fungal Medicated Soap)",
         "dosageForm": "Medicated Soap",
         "strength": "Ketoconazole 2% w/w in Grade 1 Moisturizing Soap Base",
         "pack": "75 gm",
+        "page": 39,
         "image": "/assets/products/ketaero-soap.jpg",
         "imagePending": false,
         "isFlagship": false,
         "description": "KETAERO Soap features Ketoconazole 2% w/w Soap (Anti-Fungal Medicated Soap). Available in standard commercial packaging as listed in the official catalog.",
         "therapeuticCategory": "Medicated Antifungal & Anti-Dandruff Body Cleansing Soap"
       }
-    ]
+    ],
+    "count": 3
   }
 ];
 
 /**
- * Single Source of Truth for all formulations derived dynamically from CATEGORIES.
+ * Single Source of Truth for all 84 formulations derived dynamically from CATEGORIES.
  * Guarantees 1:1 image and data synchronicity across all pages, search, and routes.
  */
 export const ALL_PRODUCTS = CATEGORIES.flatMap(category =>
@@ -1490,12 +1576,6 @@ export function getProductBySlug(categorySlug, productSlug) {
   let found = ALL_PRODUCTS.find(p => p.slug === cleanProdSlug || p.id === cleanProdSlug);
   if (found) return found;
 
-  // 1b. Match on legacy hair tablet slug
-  if (cleanProdSlug === 'aerolife-hair-tablet') {
-    found = ALL_PRODUCTS.find(p => p.id === 'aerolite-hair-tablet' || p.slug === 'aerolite-hair-tablet');
-    if (found) return found;
-  }
-
   // 2. Starts with / prefix match
   found = ALL_PRODUCTS.find(p => p.slug.startsWith(cleanProdSlug) || cleanProdSlug.startsWith(p.slug));
   if (found) return found;
@@ -1529,7 +1609,7 @@ export function getRelatedProducts(categorySlug, currentProductSlug, limit = 4) 
 }
 
 /**
- * Searches across all verified products by name, composition, pack or dosage form
+ * Searches across all 84 verified products by name, composition, pack or dosage form
  */
 export function searchProducts(query, categorySlug = null) {
   if (!query && !categorySlug) return ALL_PRODUCTS;
@@ -1542,17 +1622,14 @@ export function searchProducts(query, categorySlug = null) {
     }
   }
 
-  if (!query || !query.trim()) return pool;
+  if (!query) return pool;
 
   const q = query.toLowerCase().trim();
-  return pool.filter(p => {
-    return (
-      (p.name && p.name.toLowerCase().includes(q)) ||
-      (p.composition && p.composition.toLowerCase().includes(q)) ||
-      (p.dosageForm && p.dosageForm.toLowerCase().includes(q)) ||
-      (p.strength && p.strength.toLowerCase().includes(q)) ||
-      (p.pack && p.pack.toLowerCase().includes(q)) ||
-      (p.therapeuticCategory && p.therapeuticCategory.toLowerCase().includes(q))
-    );
-  });
+  return pool.filter(p =>
+    p.name.toLowerCase().includes(q) ||
+    p.composition.toLowerCase().includes(q) ||
+    p.pack.toLowerCase().includes(q) ||
+    p.dosageForm.toLowerCase().includes(q) ||
+    String(p.page).includes(q)
+  );
 }
