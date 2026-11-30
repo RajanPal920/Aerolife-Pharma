@@ -1,0 +1,13 @@
+# robots.txt for Aerolife Pharma
+# Official Website: https://aerolifepharma.in
+
+User-agent: *
+Allow: /
+Allow: /assets/
+Allow: /documents/
+
+# Disallow build and private assets
+Disallow: /node_modules/
+
+# Sitemaps
+Sitemap: https://aerolifepharma.in/sitemap.xml

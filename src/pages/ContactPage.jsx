@@ -19,6 +19,7 @@ import {
   AlertCircle
 } from 'lucide-react';
 import PartnershipBannerSection from '../components/PartnershipBannerSection';
+import SEO from '../components/SEO';
 
 export default function ContactPage({ isQuoteMode = false }) {
   const [searchParams] = useSearchParams();
@@ -115,11 +116,11 @@ export default function ContactPage({ isQuoteMode = false }) {
       `${formData.message}\n\n` +
       `----------------------------------------\n` +
       `Submitted via Aerolife Pharma Official Portal\n` +
-      `Target Desk: info@aerolifepharma.com\n` +
+      `Target Desk: info@aerolifepharma.in / aerolife1990@gmail.com\n` +
       `Trade Mark No. 4665534 (Class 5)`
     );
 
-    window.location.href = `mailto:info@aerolifepharma.com?subject=${emailSubject}&body=${emailBody}`;
+    window.location.href = `mailto:info@aerolifepharma.in?cc=aerolife1990@gmail.com&subject=${emailSubject}&body=${emailBody}`;
   };
 
   // WhatsApp pre-filled text for direct handoff
@@ -156,6 +157,22 @@ export default function ContactPage({ isQuoteMode = false }) {
 
   return (
     <div className="w-full bg-slate-50 min-h-screen font-sans text-slate-800 select-none">
+      <SEO
+        title={isQuoteMode ? "Request Commercial Quotation | Aerolife Pharma" : "Contact Us & PCD Franchise Inquiries | Aerolife Pharma"}
+        description={isQuoteMode ? "Submit your commercial quotation request for PCD franchise monopoly distribution or third-party contract manufacturing to Aerolife Pharma." : "Contact Aerolife Pharma corporate desk for commercial inquiries, wholesale orders, and PCD pharma franchise distribution in Waliv, Vasai (E), Maharashtra."}
+        canonicalUrl={isQuoteMode ? "/quote" : "/contact"}
+        schema={{
+          "@context": "https://schema.org",
+          "@type": "ContactPage",
+          "@id": `https://aerolifepharma.in/${isQuoteMode ? 'quote' : 'contact'}#webpage`,
+          "url": `https://aerolifepharma.in/${isQuoteMode ? 'quote' : 'contact'}`,
+          "name": isQuoteMode ? "Request Commercial Quotation | Aerolife Pharma" : "Contact Us | Aerolife Pharma",
+          "description": "Contact Aerolife Pharma corporate desk for commercial inquiries, wholesale orders, and PCD pharma franchise distribution.",
+          "isPartOf": {
+            "@id": "https://aerolifepharma.in/#website"
+          }
+        }}
+      />
 
       {/* 
         ========================================================================
@@ -339,13 +356,13 @@ export default function ContactPage({ isQuoteMode = false }) {
                 Official Email
               </h3>
               <a
-                href="mailto:info@aerolifepharma.com"
+                href="mailto:info@aerolifepharma.in"
                 className="text-xs sm:text-sm font-bold text-[#102D4B] hover:text-[#ED1C24] transition-colors block truncate"
               >
-                info@aerolifepharma.com
+                info@aerolifepharma.in
               </a>
               <p className="text-xs text-slate-500 mt-1">
-                Send official purchase orders & tender docs
+                Send official purchase orders & tender docs (or aerolife1990@gmail.com)
               </p>
             </div>
             <div className="mt-4 pt-3 border-t border-slate-100 text-[10px] font-bold text-slate-500">
@@ -378,7 +395,7 @@ export default function ContactPage({ isQuoteMode = false }) {
                 {isQuoteMode ? 'Request Commercial Quotation' : 'Send a Business Inquiry'}
               </h2>
               <p className="text-xs sm:text-sm text-slate-500 mt-1">
-                Fill out the simple form below. Your requirement will be forwarded directly to our commercial desk at <strong>info@aerolifepharma.com</strong>.
+                Fill out the simple form below. Your requirement will be forwarded directly to our commercial desk at <strong>info@aerolifepharma.in</strong>.
               </p>
             </div>
 
@@ -394,11 +411,11 @@ export default function ContactPage({ isQuoteMode = false }) {
                 </span>
 
                 <h3 className="text-xl sm:text-2xl font-black text-emerald-900 mb-2">
-                  Inquiry Dispatched to info@aerolifepharma.com
+                  Inquiry Dispatched to info@aerolifepharma.in
                 </h3>
 
                 <p className="text-xs sm:text-sm text-emerald-700 max-w-md mx-auto leading-relaxed mb-6">
-                  Thank you, <strong>{submittedData.name}</strong>. Your commercial inquiry for <strong>{submittedData.enquiryType}</strong> has been routed to our corporate trade desk at <strong>info@aerolifepharma.com</strong>. Our team will revert with batch pricing and dossiers.
+                  Thank you, <strong>{submittedData.name}</strong>. Your commercial inquiry for <strong>{submittedData.enquiryType}</strong> has been routed to our corporate trade desk at <strong>info@aerolifepharma.in</strong>. Our team will revert with batch pricing and dossiers.
                 </p>
 
                 {/* Direct WhatsApp Action for instant dispatch */}
@@ -565,12 +582,12 @@ export default function ContactPage({ isQuoteMode = false }) {
                     {isSubmitting ? (
                       <>
                         <div className="w-4 h-4 border-2 border-white border-t-transparent rounded-full animate-spin" />
-                        <span>Dispatching to info@aerolifepharma.com...</span>
+                        <span>Dispatching to info@aerolifepharma.in...</span>
                       </>
                     ) : (
                       <>
                         <Mail className="w-4 h-4" />
-                        <span>SUBMIT INQUIRY (info@aerolifepharma.com)</span>
+                        <span>SUBMIT INQUIRY (info@aerolifepharma.in)</span>
                         <ArrowRight className="w-4 h-4" />
                       </>
                     )}

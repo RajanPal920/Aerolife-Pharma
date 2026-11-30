@@ -23,6 +23,7 @@ import {
   ExternalLink
 } from 'lucide-react';
 import PartnershipBannerSection from '../components/PartnershipBannerSection';
+import SEO from '../components/SEO';
 
 export default function ProductDetailPage() {
   const { categorySlug, productSlug } = useParams();
@@ -74,6 +75,40 @@ export default function ProductDetailPage() {
 
   return (
     <div className="min-h-screen bg-slate-50/50 flex flex-col font-sans select-none">
+      <SEO
+        title={`${product.name} (${product.dosageForm}) | Aerolife Pharma`}
+        description={`${product.name} - Composition: ${product.composition}. Pack Size: ${product.pack}. ${product.description}`}
+        canonicalUrl={`/products/${category.slug}/${product.slug}`}
+        image={product.image}
+        schema={{
+          "@context": "https://schema.org",
+          "@type": "Product",
+          "@id": `https://aerolifepharma.in/products/${category.slug}/${product.slug}#product`,
+          "name": product.name,
+          "image": `https://aerolifepharma.in${product.image}`,
+          "description": product.description || `${product.name} - ${product.composition}`,
+          "category": category.title,
+          "brand": {
+            "@type": "Brand",
+            "name": "Aerolife Pharma"
+          },
+          "manufacturer": {
+            "@type": "Organization",
+            "name": "Aerolife Pharma",
+            "url": "https://aerolifepharma.in"
+          },
+          "offers": {
+            "@type": "Offer",
+            "url": `https://aerolifepharma.in/products/${category.slug}/${product.slug}`,
+            "priceCurrency": "INR",
+            "availability": "https://schema.org/InStock",
+            "seller": {
+              "@type": "Organization",
+              "name": "Aerolife Pharma"
+            }
+          }
+        }}
+      />
       
       {/* 
         ========================================================================

@@ -20,6 +20,7 @@ import {
   ChevronRight
 } from 'lucide-react';
 import PartnershipBannerSection from '../components/PartnershipBannerSection';
+import SEO from '../components/SEO';
 
 export default function QualityPage() {
   const [openFaqIdx, setOpenFaqIdx] = useState(0);
@@ -202,6 +203,11 @@ export default function QualityPage() {
 
   return (
     <div className="w-full bg-white font-sans text-slate-800 select-none">
+      <SEO
+        title="Quality Assurance & Compliance | Aerolife Pharma"
+        description="Learn about Aerolife Pharma's multi-stage quality control protocols, Schedule M and WHO-GMP compliance, stability testing, and monograph verification standards."
+        canonicalUrl="/quality"
+      />
       
       {/* 
         ========================================================================

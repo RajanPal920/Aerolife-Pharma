@@ -30,6 +30,7 @@ import {
   ExternalLink
 } from 'lucide-react';
 import PartnershipBannerSection from '../components/PartnershipBannerSection';
+import SEO from '../components/SEO';
 
 const ICON_MAP = {
   Pill: Pill,
@@ -113,6 +114,45 @@ export default function ProductCategoryPage() {
 
   return (
     <div className="min-h-screen bg-slate-50/50 flex flex-col font-sans select-none overflow-x-hidden">
+      <SEO
+        title={`${currentCategory.title} | Aerolife Pharma`}
+        description={`${currentCategory.title} by Aerolife Pharma: ${currentCategory.description} All formulations certified and produced under GMP quality standards.`}
+        canonicalUrl={`/products/${currentCategory.slug}`}
+        schema={{
+          "@context": "https://schema.org",
+          "@type": "CollectionPage",
+          "@id": `https://aerolifepharma.in/products/${currentCategory.slug}#webpage`,
+          "url": `https://aerolifepharma.in/products/${currentCategory.slug}`,
+          "name": `${currentCategory.title} | Aerolife Pharma`,
+          "description": currentCategory.description,
+          "isPartOf": {
+            "@id": "https://aerolifepharma.in/#website"
+          },
+          "breadcrumb": {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://aerolifepharma.in/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Products",
+                "item": "https://aerolifepharma.in/products"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": currentCategory.title,
+                "item": `https://aerolifepharma.in/products/${currentCategory.slug}`
+              }
+            ]
+          }
+        }}
+      />
       
       {/* 
         ========================================================================

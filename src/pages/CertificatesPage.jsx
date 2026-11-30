@@ -22,6 +22,7 @@ import {
   Layers
 } from 'lucide-react';
 import PartnershipBannerSection from '../components/PartnershipBannerSection';
+import SEO from '../components/SEO';
 
 export default function CertificatesPage() {
   const [activeGstPage, setActiveGstPage] = useState(0);
@@ -73,6 +74,11 @@ export default function CertificatesPage() {
 
   return (
     <div className="w-full bg-slate-50 min-h-screen font-sans text-slate-800 select-none">
+      <SEO
+        title="Certificates & Registrations | Aerolife Pharma"
+        description="Verify official government registrations for Aerolife Pharma: Trademark Registration Certificate (Class 5, No. 4665534) and GST Registration Certificate (GSTIN 27BFRPR0345L1ZV)."
+        canonicalUrl="/certificates"
+      />
       
       {/* 
         ========================================================================

@@ -25,6 +25,7 @@ import {
 } from 'lucide-react';
 import PartnershipBannerSection from '../components/PartnershipBannerSection';
 import AnimatedCounter from '../components/AnimatedCounter';
+import SEO from '../components/SEO';
 
 export default function AboutPage() {
   const phone = '7045147453';
@@ -32,6 +33,22 @@ export default function AboutPage() {
 
   return (
     <div className="min-h-screen w-full bg-white font-sans text-slate-800 select-none overflow-x-hidden">
+      <SEO
+        title="About Us | Aerolife Pharma - Quality & Innovation in Healthcare"
+        description="Discover Aerolife Pharma's corporate mission, values, pharmaceutical quality standards, and commitment to affordable healthcare across India."
+        canonicalUrl="/about"
+        schema={{
+          "@context": "https://schema.org",
+          "@type": "AboutPage",
+          "@id": "https://aerolifepharma.in/about#webpage",
+          "url": "https://aerolifepharma.in/about",
+          "name": "About Us | Aerolife Pharma",
+          "description": "Discover Aerolife Pharma's corporate mission, values, pharmaceutical quality standards, and commitment to affordable healthcare across India.",
+          "isPartOf": {
+            "@id": "https://aerolifepharma.in/#website"
+          }
+        }}
+      />
       
       {/* 
         ========================================================================
