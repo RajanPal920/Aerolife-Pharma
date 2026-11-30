@@ -33,6 +33,11 @@ export default function HomePage() {
         description="Aerolife Pharma is an Indian pharmaceutical healthcare company providing high-quality tablets, capsules, syrups, pediatric dry syrups, ointments, and nutraceutical formulations compliant with GMP standards."
         canonicalUrl="/"
       />
+      <SEO
+        title="Aerolife Pharma | Official Website"
+        description="Aerolife Pharma is an Indian pharmaceutical healthcare company providing high-quality tablets, capsules, syrups, pediatric dry syrups, ointments, and nutraceutical formulations compliant with GMP standards."
+        canonicalUrl="/"
+      />
       {/* 1. Main Hero Slider */}
       <HeroSlider onActionClick={handleHeroAction} />
 
