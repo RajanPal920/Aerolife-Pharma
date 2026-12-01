@@ -29,13 +29,8 @@ export default function HomePage() {
   return (
     <div className="w-full flex flex-col bg-[#F0F8FD]">
       <SEO
-        title="Aerolife Pharma"
-        description="Aerolife Pharma is an Indian pharmaceutical healthcare company providing high-quality tablets, capsules, syrups, pediatric dry syrups, ointments, and nutraceutical formulations compliant with GMP standards."
-        canonicalUrl="/"
-      />
-      <SEO
-        title="Aerolife Pharma | Official Website"
-        description="Aerolife Pharma is an Indian pharmaceutical healthcare company providing high-quality tablets, capsules, syrups, pediatric dry syrups, ointments, and nutraceutical formulations compliant with GMP standards."
+        title="AeroLife Pharma | Official Website"
+        description="AeroLife Pharma is an Indian pharmaceutical healthcare company providing high-quality tablets, capsules, syrups, pediatric dry syrups, ointments, and nutraceutical formulations compliant with GMP standards."
         canonicalUrl="/"
       />
       {/* 1. Main Hero Slider */}

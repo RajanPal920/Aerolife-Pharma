@@ -151,16 +151,16 @@ export default function ProductsPage() {
   return (
     <div className="min-h-screen bg-slate-50/50 flex flex-col font-sans select-none">
       <SEO
-        title="Products Portfolio | Aerolife Pharma - Commercial Formulations"
-        description="Explore Aerolife Pharma's complete catalog of 85+ approved formulations across tablets, capsules, oral liquids, pediatric dry syrups, creams, ointments, and nutraceuticals."
+        title="Products Portfolio | AeroLife Pharma - Commercial Formulations"
+        description="Explore AeroLife Pharma's complete catalog of 85+ approved formulations across tablets, capsules, oral liquids, pediatric dry syrups, creams, ointments, and nutraceuticals."
         canonicalUrl="/products"
         schema={{
           "@context": "https://schema.org",
           "@type": "CollectionPage",
           "@id": "https://aerolifepharma.in/products#webpage",
           "url": "https://aerolifepharma.in/products",
-          "name": "Products Portfolio | Aerolife Pharma",
-          "description": "Explore Aerolife Pharma's complete catalog of 85+ approved formulations across tablets, capsules, oral liquids, pediatric dry syrups, creams, ointments, and nutraceuticals.",
+          "name": "Products Portfolio | AeroLife Pharma",
+          "description": "Explore AeroLife Pharma's complete catalog of 85+ approved formulations across tablets, capsules, oral liquids, pediatric dry syrups, creams, ointments, and nutraceuticals.",
           "isPartOf": {
             "@id": "https://aerolifepharma.in/#website"
           }

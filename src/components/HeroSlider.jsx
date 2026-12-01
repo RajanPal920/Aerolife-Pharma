@@ -26,7 +26,7 @@ const SLIDES_DATA = [
       'GLOBAL STANDARDS'
     ],
     image: '/assets/hero_healthcare_1794824904141.jpg',
-    imageAlt: 'Aerolife Pharma healthcare commitment and medical conference collaboration',
+    imageAlt: 'AeroLife Pharma healthcare commitment and medical conference collaboration',
     objectPosition: 'center 40%'
   },
   {
@@ -49,7 +49,7 @@ const SLIDES_DATA = [
       'PRODUCT DIVERSITY'
     ],
     image: '/assets/hero_manufacturing_1794824908214.jpg',
-    imageAlt: 'Aerolife Pharma modern formulation manufacturing facility',
+    imageAlt: 'AeroLife Pharma modern formulation manufacturing facility',
     objectPosition: 'center center'
   },
   {
@@ -59,7 +59,7 @@ const SLIDES_DATA = [
     headlineHighlight: 'QUALITY.',
     headlinePost: 'THROUGH',
     description: 'Focused on quality, consistency, and dependable pharmaceutical partnerships to support healthcare businesses, PCD franchise partners, and institutional customers.',
-    ctaPrimary: 'About Aerolife',
+    ctaPrimary: 'About AeroLife',
     ctaSecondary: 'Partner With Us',
     targetPrimary: '#about',
     targetSecondary: '#enquire',
@@ -72,7 +72,7 @@ const SLIDES_DATA = [
       'TRUST & CONSISTENCY'
     ],
     image: '/assets/hero_quality_1794824912430.jpg',
-    imageAlt: 'Aerolife Pharma quality inspection and analytical testing laboratory',
+    imageAlt: 'AeroLife Pharma quality inspection and analytical testing laboratory',
     objectPosition: 'center 35%'
   },
   {
@@ -95,7 +95,7 @@ const SLIDES_DATA = [
       'REGULATORY INTEGRITY'
     ],
     image: '/assets/hero_manufacturing_slide4.jpg',
-    imageAlt: 'Aerolife Pharma advanced automated blister packaging line and high-tech cleanroom facility',
+    imageAlt: 'AeroLife Pharma advanced automated blister packaging line and high-tech cleanroom facility',
     objectPosition: 'center 45%'
   }
 ];
@@ -208,7 +208,7 @@ export default function HeroSlider({ onActionClick }) {
       onTouchStart={handleTouchStart}
       onTouchMove={handleTouchMove}
       onTouchEnd={handleTouchEnd}
-      aria-label="Aerolife Pharma Homepage Hero Slider"
+      aria-label="AeroLife Pharma Homepage Hero Slider"
       role="region"
     >
       {/* 

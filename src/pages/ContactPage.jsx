@@ -158,16 +158,16 @@ export default function ContactPage({ isQuoteMode = false }) {
   return (
     <div className="w-full bg-slate-50 min-h-screen font-sans text-slate-800 select-none">
       <SEO
-        title={isQuoteMode ? "Request Commercial Quotation | Aerolife Pharma" : "Contact Us & PCD Franchise Inquiries | Aerolife Pharma"}
-        description={isQuoteMode ? "Submit your commercial quotation request for PCD franchise monopoly distribution or third-party contract manufacturing to Aerolife Pharma." : "Contact Aerolife Pharma corporate desk for commercial inquiries, wholesale orders, and PCD pharma franchise distribution in Waliv, Vasai (E), Maharashtra."}
+        title={isQuoteMode ? "Request Commercial Quotation | AeroLife Pharma" : "Contact Us & PCD Franchise Inquiries | AeroLife Pharma"}
+        description={isQuoteMode ? "Submit your commercial quotation request for PCD franchise monopoly distribution or third-party contract manufacturing to AeroLife Pharma." : "Contact AeroLife Pharma corporate desk for commercial inquiries, wholesale orders, and PCD pharma franchise distribution in Waliv, Vasai (E), Maharashtra."}
         canonicalUrl={isQuoteMode ? "/quote" : "/contact"}
         schema={{
           "@context": "https://schema.org",
           "@type": "ContactPage",
           "@id": `https://aerolifepharma.in/${isQuoteMode ? 'quote' : 'contact'}#webpage`,
           "url": `https://aerolifepharma.in/${isQuoteMode ? 'quote' : 'contact'}`,
-          "name": isQuoteMode ? "Request Commercial Quotation | Aerolife Pharma" : "Contact Us | Aerolife Pharma",
-          "description": "Contact Aerolife Pharma corporate desk for commercial inquiries, wholesale orders, and PCD pharma franchise distribution.",
+          "name": isQuoteMode ? "Request Commercial Quotation | AeroLife Pharma" : "Contact Us | AeroLife Pharma",
+          "description": "Contact AeroLife Pharma corporate desk for commercial inquiries, wholesale orders, and PCD pharma franchise distribution.",
           "isPartOf": {
             "@id": "https://aerolifepharma.in/#website"
           }

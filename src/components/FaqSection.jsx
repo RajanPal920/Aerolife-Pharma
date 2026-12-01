@@ -4,12 +4,12 @@ import { Link } from 'react-router-dom';
 
 const FAQS = [
   {
-    q: 'How can I apply for an exclusive PCD Pharma Franchise with Aerolife Pharma?',
+    q: 'How can I apply for an exclusive PCD Pharma Franchise with AeroLife Pharma?',
     a: 'You can apply directly through our website by submitting the Request Quotation form or calling our corporate desk at +91 7045147453. We provide exclusive district-wise monopoly marketing rights along with complete promotional support, product glossaries, and visual aids.'
   },
   {
     q: 'What quality certifications and regulatory standards do your manufacturing facilities follow?',
-    a: 'All Aerolife Pharma products are manufactured in compliance with international WHO-GMP, ISO 9001:2015, and revised Schedule M guidelines. Our operations feature Class 100,000 cleanrooms, automated blister packaging lines, and rigorous HPLC analytical quality testing.'
+    a: 'All AeroLife Pharma products are manufactured in compliance with international WHO-GMP, ISO 9001:2015, and revised Schedule M guidelines. Our operations feature Class 100,000 cleanrooms, automated blister packaging lines, and rigorous HPLC analytical quality testing.'
   },
   {
     q: 'Can I download the complete commercial product catalogue?',

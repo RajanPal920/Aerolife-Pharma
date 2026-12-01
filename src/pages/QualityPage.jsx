@@ -204,8 +204,8 @@ export default function QualityPage() {
   return (
     <div className="w-full bg-white font-sans text-slate-800 select-none">
       <SEO
-        title="Quality Assurance & Compliance | Aerolife Pharma"
-        description="Learn about Aerolife Pharma's multi-stage quality control protocols, Schedule M and WHO-GMP compliance, stability testing, and monograph verification standards."
+        title="Quality Assurance & Compliance | AeroLife Pharma"
+        description="Learn about AeroLife Pharma's multi-stage quality control protocols, Schedule M and WHO-GMP compliance, stability testing, and monograph verification standards."
         canonicalUrl="/quality"
       />
       

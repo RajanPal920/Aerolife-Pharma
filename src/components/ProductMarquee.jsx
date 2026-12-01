@@ -51,7 +51,7 @@ export default function ProductMarquee({ onProductClick }) {
         border: 'none',
         outline: 'none',
       }}
-      aria-label="Aerolife Pharma Flagship Products Marquee"
+      aria-label="AeroLife Pharma Flagship Products Marquee"
     >
       {/* Scrolling Content Track - Seamless Infinite Loop, Pause on Hover */}
       <div className="animate-marquee flex items-center gap-3 sm:gap-4 md:gap-5 pl-4 no-scrollbar">

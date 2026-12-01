@@ -298,11 +298,11 @@ export default function Navbar({ onNavigate }) {
           <Link
             to="/"
             className="flex items-center justify-center group focus:outline-none focus:ring-2 focus:ring-[#00AEEF] focus:ring-offset-2 rounded transition-transform duration-200 hover:scale-[1.01]"
-            aria-label="Aero Life Pharma Home"
+            aria-label="AeroLife Pharma Home"
           >
             <img
               src="/assets/aerolife-logo.svg"
-              alt="Aero Life Pharma - Original Logo"
+              alt="AeroLife Pharma - Original Logo"
               className="h-9 sm:h-11 md:h-12 lg:h-[58px] xl:h-[62px] w-auto max-w-[170px] sm:max-w-[200px] md:max-w-[220px] lg:max-w-[250px] xl:max-w-[260px] object-contain transition-all duration-200"
               onError={(e) => {
                 e.currentTarget.onerror = null;
@@ -815,7 +815,7 @@ export default function Navbar({ onNavigate }) {
                   Navigation
                 </span>
                 <span className="text-xs font-semibold text-[#00AEEF]">
-                  Aero Life Pharma
+                  AeroLife Pharma
                 </span>
               </div>
 
@@ -995,7 +995,7 @@ export default function Navbar({ onNavigate }) {
               </Link>
 
               <p className="text-[11px] text-center text-slate-400">
-                Aero Life Pharma Corporate Catalogue & Formulations
+                AeroLife Pharma Corporate Catalogue & Formulations
               </p>
             </div>
 

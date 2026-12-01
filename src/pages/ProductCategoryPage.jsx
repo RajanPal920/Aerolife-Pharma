@@ -115,15 +115,15 @@ export default function ProductCategoryPage() {
   return (
     <div className="min-h-screen bg-slate-50/50 flex flex-col font-sans select-none overflow-x-hidden">
       <SEO
-        title={`${currentCategory.title} | Aerolife Pharma`}
-        description={`${currentCategory.title} by Aerolife Pharma: ${currentCategory.description} All formulations certified and produced under GMP quality standards.`}
+        title={`${currentCategory.title} | AeroLife Pharma`}
+        description={`${currentCategory.title} by AeroLife Pharma: ${currentCategory.description} All formulations certified and produced under GMP quality standards.`}
         canonicalUrl={`/products/${currentCategory.slug}`}
         schema={{
           "@context": "https://schema.org",
           "@type": "CollectionPage",
           "@id": `https://aerolifepharma.in/products/${currentCategory.slug}#webpage`,
           "url": `https://aerolifepharma.in/products/${currentCategory.slug}`,
-          "name": `${currentCategory.title} | Aerolife Pharma`,
+          "name": `${currentCategory.title} | AeroLife Pharma`,
           "description": currentCategory.description,
           "isPartOf": {
             "@id": "https://aerolifepharma.in/#website"

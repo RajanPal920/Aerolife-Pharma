@@ -39,7 +39,7 @@ export default function WhyChooseUsSection() {
     <section 
       id="why-choose-us" 
       className="py-16 sm:py-20 lg:py-24 bg-[#F0F8FD] relative overflow-hidden scroll-mt-24"
-      aria-label="Why Choose Aerolife Pharma"
+      aria-label="Why Choose AeroLife Pharma"
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         

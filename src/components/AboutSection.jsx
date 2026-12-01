@@ -20,7 +20,7 @@ export default function AboutSection() {
     <section 
       id="about-overview" 
       className="py-16 sm:py-20 lg:py-24 bg-[#F0F8FD] border-y border-sky-100/90 relative overflow-hidden scroll-mt-24"
-      aria-label="About Aerolife Pharma Overview"
+      aria-label="About AeroLife Pharma Overview"
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         
@@ -43,7 +43,7 @@ export default function AboutSection() {
               <div className="relative group overflow-hidden rounded-2xl shadow-sm border border-slate-200/80 bg-white aspect-[4/3]">
                 <img 
                   src="/assets/hero_healthcare_1794824904141.jpg" 
-                  alt="Aerolife Pharma healthcare collaboration and leadership"
+                  alt="AeroLife Pharma healthcare collaboration and leadership"
                   className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500"
                   loading="lazy"
                 />
@@ -57,7 +57,7 @@ export default function AboutSection() {
               <div className="relative group overflow-hidden rounded-2xl shadow-sm border border-slate-200/80 bg-white aspect-[4/3]">
                 <img 
                   src="/assets/hero_quality_1794824912430.jpg" 
-                  alt="Aerolife Pharma analytical testing and laboratory inspection"
+                  alt="AeroLife Pharma analytical testing and laboratory inspection"
                   className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500"
                   loading="lazy"
                 />
@@ -71,7 +71,7 @@ export default function AboutSection() {
               <div className="relative group overflow-hidden rounded-2xl shadow-sm border border-slate-200/80 bg-white aspect-[4/3]">
                 <img 
                   src="/assets/hero_manufacturing_slide4.jpg" 
-                  alt="Aerolife Pharma advanced automated cleanroom packaging"
+                  alt="AeroLife Pharma advanced automated cleanroom packaging"
                   className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500"
                   loading="lazy"
                 />
@@ -85,7 +85,7 @@ export default function AboutSection() {
               <div className="relative group overflow-hidden rounded-2xl shadow-sm border border-slate-200/80 bg-white aspect-[4/3]">
                 <img 
                   src="/assets/about_pharma_formulation.jpg" 
-                  alt="Aero Life Pharma automated packaging and blister formulation line"
+                  alt="AeroLife Pharma automated packaging and blister formulation line"
                   className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500"
                   loading="lazy"
                 />
@@ -143,7 +143,7 @@ export default function AboutSection() {
 
             {/* Paragraph 1: Authentic Company Details */}
             <p className="text-sm sm:text-base text-slate-700 leading-relaxed mb-4 font-normal">
-              Aero Life Pharma is a government-registered pharmaceutical enterprise (Trade Mark No. <strong className="text-[#102D4B]">4665534</strong>, Class 5) headquartered in Vasai East, Palghar, Maharashtra. We are dedicated to delivering high-efficacy healthcare therapeutics with an unwavering commitment to analytical precision, patient safety, and dependable ethical practices.
+              AeroLife Pharma is a government-registered pharmaceutical enterprise (Trade Mark No. <strong className="text-[#102D4B]">4665534</strong>, Class 5) headquartered in Vasai East, Palghar, Maharashtra. We are dedicated to delivering high-efficacy healthcare therapeutics with an unwavering commitment to analytical precision, patient safety, and dependable ethical practices.
             </p>
 
             {/* Paragraph 2: Formulation & Compliance Focus */}

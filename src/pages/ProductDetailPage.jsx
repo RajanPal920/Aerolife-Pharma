@@ -76,7 +76,7 @@ export default function ProductDetailPage() {
   return (
     <div className="min-h-screen bg-slate-50/50 flex flex-col font-sans select-none">
       <SEO
-        title={`${product.name} (${product.dosageForm}) | Aerolife Pharma`}
+        title={`${product.name} (${product.dosageForm}) | AeroLife Pharma`}
         description={`${product.name} - Composition: ${product.composition}. Pack Size: ${product.pack}. ${product.description}`}
         canonicalUrl={`/products/${category.slug}/${product.slug}`}
         image={product.image}
@@ -90,12 +90,12 @@ export default function ProductDetailPage() {
           "category": category.title,
           "brand": {
             "@type": "Brand",
-            "name": "Aerolife Pharma"
+            "name": "AeroLife Pharma"
           },
           "manufacturer": {
             "@type": "Organization",
-            "name": "Aerolife Pharma",
-            "url": "https://aerolifepharma.in"
+            "name": "AeroLife Pharma",
+            "url": "https://aerolifepharma.in/"
           },
           "offers": {
             "@type": "Offer",
@@ -104,7 +104,7 @@ export default function ProductDetailPage() {
             "availability": "https://schema.org/InStock",
             "seller": {
               "@type": "Organization",
-              "name": "Aerolife Pharma"
+              "name": "AeroLife Pharma"
             }
           }
         }}

@@ -26,7 +26,7 @@ export default function FloatingContactButtons() {
           onMouseEnter={() => setShowTooltip('call')}
           onMouseLeave={() => setShowTooltip('')}
           className="w-14 h-14 sm:w-16 sm:h-16 rounded-full bg-[#00AEEF] hover:bg-[#0097D1] text-white shadow-2xl hover:shadow-cyan-400/50 flex items-center justify-center transition-all duration-300 hover:scale-110 active:scale-95 focus:outline-none cursor-pointer"
-          aria-label={`Direct Call to Aero Life Pharma at +91 ${phone}`}
+          aria-label={`Direct Call to AeroLife Pharma at +91 ${phone}`}
         >
           <PhoneCall className="w-6 h-6 sm:w-7 sm:h-7 text-white" />
         </a>
@@ -47,7 +47,7 @@ export default function FloatingContactButtons() {
           onMouseEnter={() => setShowTooltip('whatsapp')}
           onMouseLeave={() => setShowTooltip('')}
           className="w-14 h-14 sm:w-16 sm:h-16 rounded-full bg-[#25D366] hover:bg-[#20ba59] text-white shadow-2xl hover:shadow-green-500/40 flex items-center justify-center transition-all duration-300 hover:scale-110 active:scale-95 focus:outline-none cursor-pointer"
-          aria-label="Chat with Aero Life Pharma on WhatsApp"
+          aria-label="Chat with AeroLife Pharma on WhatsApp"
         >
           {/* Authentic Official WhatsApp Vector Icon - Enlarged */}
           <svg

@@ -5,12 +5,12 @@ import { ArrowRight } from 'lucide-react';
 export default function PartnershipBannerSection({
   tag = 'PARTNER WITH AEROLIFE PHARMA',
   title = "LET'S BUILD BETTER HEALTHCARE CONNECTIONS.",
-  description = 'Have a product enquiry or want to partner with Aerolife Pharma for third-party contract manufacturing or exclusive PCD franchise rights? Our commercial team is ready to assist you with complete dossiers and price lists.',
+  description = 'Have a product enquiry or want to partner with AeroLife Pharma for third-party contract manufacturing or exclusive PCD franchise rights? Our commercial team is ready to assist you with complete dossiers and price lists.',
   primaryText = 'GET IN TOUCH',
   primaryLink = '/contact',
   secondaryText = 'EXPLORE PRODUCTS',
   secondaryLink = '/products',
-  whatsappMessage = 'Hi Aerolife Pharma, I would like to inquire about commercial distribution and product dossiers.'
+  whatsappMessage = 'Hi AeroLife Pharma, I would like to inquire about commercial distribution and product dossiers.'
 }) {
   const phone = '7045147453';
   const whatsappUrl = `https://wa.me/91${phone}?text=${encodeURIComponent(whatsappMessage)}`;
@@ -19,7 +19,7 @@ export default function PartnershipBannerSection({
     <section 
       id="partnership-banner" 
       className="relative w-full py-16 sm:py-20 lg:py-24 bg-[#102D4B] text-white overflow-hidden scroll-mt-24 border-t border-sky-900/40"
-      aria-label="Partner with Aerolife Pharma"
+      aria-label="Partner with AeroLife Pharma"
     >
       {/* Subtle Technical Grid Background Pattern */}
       <div 
@@ -90,8 +90,8 @@ export default function PartnershipBannerSection({
               href={whatsappUrl}
               target="_blank"
               rel="noopener noreferrer"
-              aria-label="Direct WhatsApp Inquiry with Aerolife Pharma"
-              title="Chat with Aerolife Pharma on WhatsApp"
+              aria-label="Direct WhatsApp Inquiry with AeroLife Pharma"
+              title="Chat with AeroLife Pharma on WhatsApp"
               className="inline-flex items-center justify-center w-12 h-12 rounded-xl bg-[#25D366] hover:bg-[#20ba59] text-white shadow-lg shadow-[#25D366]/30 transition-all duration-200 hover:scale-105 active:scale-95 flex-shrink-0"
             >
               <svg className="w-6 h-6 fill-current" viewBox="0 0 24 24">

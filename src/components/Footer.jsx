@@ -30,7 +30,7 @@ export default function Footer() {
             <Link to="/" className="inline-block bg-white p-3.5 sm:p-4 rounded-2xl shadow-md border border-slate-100 hover:shadow-lg transition-shadow">
               <img 
                 src="/assets/aerolife-logo.svg" 
-                alt="Aero Life Pharma" 
+                alt="AeroLife Pharma" 
                 className="h-14 sm:h-16 w-auto"
                 onError={(e) => {
                   e.currentTarget.onerror = null;
@@ -261,7 +261,7 @@ export default function Footer() {
         {/* Bottom Bar: Copyright & TM Notice */}
         <div className="mt-12 pt-8 border-t border-slate-800 text-xs text-slate-500 flex flex-col md:flex-row items-center justify-between gap-4">
           <p>
-            © {currentYear} <span className="text-white font-semibold">AERO LIFE PHARMA</span>. All rights reserved.
+            © {currentYear} <span className="text-white font-semibold">AeroLife Pharma</span>. All rights reserved.
           </p>
           <p className="text-[11px] text-slate-400 text-center md:text-right">
             Government Registered Trademark (Class 5 Medical & Pharmaceutical, TM No. 4665534). Compliant with Schedule M & WHO-GMP Guidelines.

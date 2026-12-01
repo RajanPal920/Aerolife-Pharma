@@ -1,5 +1,5 @@
-# robots.txt for Aerolife Pharma
-# Official Website: https://aerolifepharma.in
+# robots.txt for AeroLife Pharma
+# Official Website: https://aerolifepharma.in/
 
 User-agent: *
 Allow: /

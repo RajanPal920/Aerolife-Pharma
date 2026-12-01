@@ -1,12 +1,60 @@
 import { useEffect } from 'react';
 
-const DEFAULT_TITLE = 'Aerolife Pharma | Official Website';
-const DEFAULT_DESC = 'Aerolife Pharma is an Indian pharmaceutical healthcare company providing high-quality tablets, capsules, syrups, pediatric dry syrups, ointments, and nutraceutical formulations compliant with GMP standards.';
+const BRAND_NAME = 'AeroLife Pharma';
+const DEFAULT_TITLE = `${BRAND_NAME} | Official Website`;
+const DEFAULT_DESC = 'AeroLife Pharma is an Indian pharmaceutical healthcare company providing high-quality tablets, capsules, syrups, pediatric dry syrups, ointments, and nutraceutical formulations compliant with GMP standards.';
 const DOMAIN = 'https://aerolifepharma.in';
 const DEFAULT_IMAGE = `${DOMAIN}/og-image.jpg`;
 
+const WEBSITE_SCHEMA = {
+  '@type': 'WebSite',
+  '@id': `${DOMAIN}/#website`,
+  url: `${DOMAIN}/`,
+  name: BRAND_NAME,
+  alternateName: 'AeroLife',
+  description: 'Quality Pharmaceutical Formulations, Healthcare Solutions & Wellness Products',
+  publisher: {
+    '@id': `${DOMAIN}/#organization`
+  },
+  inLanguage: 'en-IN'
+};
+
+const ORGANIZATION_SCHEMA = {
+  '@type': 'Organization',
+  '@id': `${DOMAIN}/#organization`,
+  name: BRAND_NAME,
+  alternateName: 'Aero Life Pharma',
+  url: `${DOMAIN}/`,
+  logo: {
+    '@type': 'ImageObject',
+    url: `${DOMAIN}/assets/aerolife-logo.png`,
+    caption: `${BRAND_NAME} Logo`
+  },
+  image: `${DOMAIN}/assets/aerolife-logo.png`,
+  description: 'AeroLife Pharma is an established pharmaceutical company in India delivering quality therapeutic formulations across tablets, capsules, syrups, dry syrups, ointments, and nutraceutical care.',
+  email: 'aerolife1990@gmail.com',
+  telephone: '+91-7045147453',
+  address: {
+    '@type': 'PostalAddress',
+    streetAddress: 'Shop No. 8, Laxmi Appt., Near Hanuman Mandir, Waliv, Vasai (E)',
+    addressLocality: 'Palghar',
+    addressRegion: 'Maharashtra',
+    postalCode: '401208',
+    addressCountry: 'IN'
+  },
+  contactPoint: [
+    {
+      '@type': 'ContactPoint',
+      telephone: '+91-7045147453',
+      contactType: 'sales',
+      areaServed: 'IN',
+      availableLanguage: ['English', 'Hindi']
+    }
+  ]
+};
+
 /**
- * Enterprise SEO & Social Meta Manager for Aerolife Pharma
+ * Enterprise SEO & Social Meta Manager for AeroLife Pharma
  * Dynamically synchronizes document title, canonical link, open graph, twitter, and schema.
  */
 export default function SEO({
@@ -17,10 +65,19 @@ export default function SEO({
   type = 'website',
   schema = null
 }) {
-  const fullTitle = title ? (title.includes('Aerolife') ? title : `${title} | Aerolife Pharma`) : DEFAULT_TITLE;
+  const fullTitle = title
+    ? /aerolife/i.test(title)
+      ? title
+      : `${title} | ${BRAND_NAME}`
+    : DEFAULT_TITLE;
   const fullDesc = description || DEFAULT_DESC;
-  const finalCanonical = canonicalUrl ? (canonicalUrl.startsWith('http') ? canonicalUrl : `${DOMAIN}${canonicalUrl}`) : `${DOMAIN}/`;
+  const finalCanonical = canonicalUrl
+    ? canonicalUrl.startsWith('http')
+      ? canonicalUrl
+      : `${DOMAIN}${canonicalUrl}`
+    : `${DOMAIN}/`;
   const finalImage = image.startsWith('http') ? image : `${DOMAIN}${image}`;
+  const isHomepage = finalCanonical === `${DOMAIN}/`;
 
   useEffect(() => {
     // 1. Update Document Title
@@ -51,7 +108,7 @@ export default function SEO({
     linkCanonical.setAttribute('href', finalCanonical);
 
     // 4. Open Graph Tags
-    setMetaTag('property', 'og:site_name', 'Aerolife Pharma');
+    setMetaTag('property', 'og:site_name', BRAND_NAME);
     setMetaTag('property', 'og:type', type);
     setMetaTag('property', 'og:title', fullTitle);
     setMetaTag('property', 'og:description', fullDesc);
@@ -65,7 +122,22 @@ export default function SEO({
     setMetaTag('name', 'twitter:description', fullDesc);
     setMetaTag('name', 'twitter:image', finalImage);
 
-    // 6. Optional Per-Page JSON-LD Structured Data
+    // 6. Keep WebSite JSON-LD structured data on the homepage only without duplicating
+    const siteSchemaScript = document.getElementById('site-structured-data');
+    if (siteSchemaScript) {
+      siteSchemaScript.textContent = JSON.stringify(
+        {
+          '@context': 'https://schema.org',
+          '@graph': isHomepage
+            ? [WEBSITE_SCHEMA, ORGANIZATION_SCHEMA]
+            : [ORGANIZATION_SCHEMA]
+        },
+        null,
+        2
+      );
+    }
+
+    // 7. Optional Per-Page JSON-LD Structured Data
     const existingSchemaScript = document.getElementById('page-structured-data');
     if (existingSchemaScript) {
       existingSchemaScript.remove();
@@ -84,7 +156,7 @@ export default function SEO({
       const s = document.getElementById('page-structured-data');
       if (s) s.remove();
     };
-  }, [fullTitle, fullDesc, finalCanonical, finalImage, type, schema]);
+  }, [fullTitle, fullDesc, finalCanonical, finalImage, type, schema, isHomepage]);
 
   return null;
 }
