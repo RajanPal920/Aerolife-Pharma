@@ -1,0 +1,28 @@
+# Hostinger Apache / LiteSpeed configuration for AeroLife Pharma React + Vite SPA
+
+# Ensure proper MIME types for ES modules, stylesheets, and web assets
+<IfModule mod_mime.c>
+  AddType application/javascript .js .mjs
+  AddType text/css .css
+  AddType image/svg+xml .svg
+  AddType application/manifest+json .webmanifest
+</IfModule>
+
+Options -Indexes
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteBase /
+
+  # Serve existing files and directories directly (JS, CSS, images, favicons, PDFs)
+  RewriteCond %{REQUEST_FILENAME} -f [OR]
+  RewriteCond %{REQUEST_FILENAME} -d
+  RewriteRule ^ - [L]
+
+  # Never rewrite missing asset, script, or style requests to index.html
+  RewriteRule ^(assets|documents)/ - [R=404,L]
+  RewriteRule \.(js|mjs|css|map|png|jpe?g|gif|svg|ico|webp|woff2?|ttf|eot|pdf|xml|txt|webmanifest|json)$ - [R=404,L]
+
+  # SPA fallback for React Router client routes
+  RewriteRule ^ /index.html [L]
+</IfModule>
